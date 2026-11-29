@@ -102,7 +102,7 @@ For more estates, see our guide to [vineyards and wineries near Rome](/guides/vi
 
 ### December: a Christmas town and a winery
 
-In December you can pair a winery booking with Frascati's Christmas lights and market. Our [Frascati Christmas 2026 guide](/guides/frascati-christmas/) has the market dates and events. The 2026–27 Christmas Village runs from 21 November 2026 to 10 January 2027, separately from the winery tours.
+[In December](/guides/frascati-december/) you can pair a winery booking with Frascati's Christmas lights and market. Our [Frascati Christmas 2026 guide](/guides/frascati-christmas/) has the market dates and events. The 2026–27 Christmas Village runs from 21 November 2026 to 10 January 2027, separately from the winery tours.
 
 Choose December if you want the market and lights as well as a tasting, don't mind a busy town centre on popular dates, and can plan around short days.
 

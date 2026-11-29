@@ -279,6 +279,7 @@ Event details come from the organisers or local event calendars; transport and c
 ## Related reading
 
 - [Best time to visit Frascati](/guides/best-time-to-visit-frascati/)
+- [Frascati in December: a week-by-week plan](/guides/frascati-december/)
 - [Rome to Frascati by train](/guides/rome-to-frascati-by-train/)
 - [Frascati wine tours from Rome](/guides/frascati-wine-tours-from-rome/)
 - [Frascati cellars: a town wine walk](/guides/frascati-cellars-town-wine-walk/)
