@@ -84,9 +84,9 @@ There is no single week that is reliably the least crowded. Weekend market days 
 
 ## December 2026 Christmas events in and around Frascati
 
-The [Frascati Christmas Village](/guides/frascati-christmas/) is listed for 21 November 2026 to 10 January 2027, with 30 wooden chalets along Viale Vittorio Veneto, lights leading into the historic centre and a traditional carousel. Entry is free; food, drinks, rides and other attractions cost extra. Published general hours differ between listings, so check the organiser's latest information for your day. A season-long market does not mean that every chalet opens for every advertised hour.
+The [Frascati Christmas Village](/guides/frascati-christmas/) is listed for 21 November 2026 to 10 January 2027, with 30 wooden chalets along Viale Vittorio Veneto, lights leading into the historic centre and a traditional carousel. Entry is free; food, drinks, rides and other attractions cost extra. Published general hours [differ between listings](https://italive.it/christmas-village-frascati/), so check [the organiser's latest information](https://www.castellinforma.it/home/event/144711) for your day. A season-long market does not mean that every chalet opens for every advertised hour.
 
-The wider Natale in Festa programme in the Castelli Romani adds dated concerts, tastings and Christmas villages in Frascati, Grottaferrata and Monte Porzio Catone. Our [Frascati at Christmas 2026 guide](/guides/frascati-christmas/) lists them with dates, venues and booking notes, along with the market's hours and a section on ice skating.
+The wider [Natale in Festa programme](https://ospitalitacastelliromani.it/eventi/) in the Castelli Romani adds dated concerts, tastings and Christmas villages in Frascati, Grottaferrata and Monte Porzio Catone. Our [Frascati at Christmas 2026 guide](/guides/frascati-christmas/) lists them with dates, venues and booking notes, along with the market's hours and a section on ice skating.
 
 For the market itself, browse while it is still light and come back after dusk for the lights. A late lunch or an early dinner bridges the two.
 
@@ -96,7 +96,7 @@ December is coat weather, not snow weather. At Roma Ciampino, the nearest long-t
 
 ### Daylight and sunset in December
 
-You get just over nine hours of daylight in December. Sunset is about 4:40 pm for most of the month, with the earliest sunsets in the first half of December and a few minutes more light by 31 December. A four-hour morning wine tour that ends in mid-afternoon leaves you an hour or so of daylight for views and the outside of the villas.
+You get just over nine hours of daylight in December. [Sunset is about 4:40 pm](https://www.timeanddate.com/sun/italy/rome?month=12&year=2026) for most of the month, with the earliest sunsets in the first half of December and a few minutes more light by 31 December. A four-hour morning wine tour that ends in mid-afternoon leaves you an hour or so of daylight for views and the outside of the villas.
 
 The early dark does not spoil the day, because the market lights are part of the appeal. It does mean choosing priorities: if you want daytime panoramas or photographs, take them before an afternoon tasting or straight after you arrive.
 
@@ -389,20 +389,6 @@ December suits you if you want the festive atmosphere; January suits a quieter, 
 For a first visit with a free day in Rome, book a morning Frascati wine tour with lunch and a station transfer, then stay in town for the Christmas lights. That plan works in most weather. If your group doesn't drink wine, skip the winery and spend a slow afternoon in the town and the market.
 
 Avoid an overfilled day: a four-hour wine tour, several Castelli Romani towns, a long villa visit and several Christmas markets do not fit into one public-transport day in December's short daylight.
-
-## Sources
-
-Dates, prices and inclusions come from the organisers and operators, checked in November 2026; check them again before you travel.
-
-- [Castellinforma, Frascati Christmas Village](https://www.castellinforma.it/home/event/144711): dates from 21 November 2026 to 10 January 2027, 30 chalets, venue and general hours.
-- [ITALIVE, Christmas Village Frascati](https://italive.it/christmas-village-frascati/): the same dates, 30 chalets and free entry, with a later general closing hour.
-- [Ospitalità Castelli Romani, Natale in Festa 2026](https://ospitalitacastelliromani.it/eventi/): dated events in Frascati, Grottaferrata and Monte Porzio Catone.
-- [Minardi, Traditional Wine Tour](https://minardifrascatiwinery.com/wine-tours/traditional-wine-tour/): itinerary, local transfers, lunch, sample train instructions, adult price and usual days.
-- [Old Frascati, Classic Half-Day Wine Tour](https://oldfrascati.com/tour/classic-half-day-wine-tour/): inclusions, adult price from 16, end time and Saturday meeting station.
-- [Merumalia, wine tours](https://www.merumalia.it/en/wine-tours-2/): the estate's tastings and organic wines.
-- [Freedome, Merumalia cellar visit](https://freedome.it/en/activity/visit-cellar-tasting-wines-frascati/): the 90-minute tasting and its indoor room in winter or rain.
-- [Trenitalia](https://www.trenitalia.com/): current timetables, fares and holiday services.
-- Climate: long-term averages for Roma Ciampino. Sunset: published sunrise and sunset tables for Rome, December 2026.
 
 ## Related reading
 

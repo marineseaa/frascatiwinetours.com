@@ -107,7 +107,7 @@ So the safest window for harvest activity is September, while early October depe
 
 **Sagra dell'Uva, Marino.** Marino, a few kilometres from Frascati, has held its grape festival since 1925, traditionally around the first Sunday of October. Its best-known moment is the *Miracolo delle Fontane*, when the town's fountains flow with wine. The 2026 edition, the 102nd, ran over two weekends, on 26 and 27 September and 3 to 5 October, with the wine fountains on the afternoons of 4 and 5 October. As of 18 November 2026, no 2027 dates were published on the [festival's official site](https://www.sagradelluvamarino.it), so check it before you fix your dates. The festival is a day out in its own right, not part of a Frascati tour, and it brings busy roads, trains and restaurants across the Castelli Romani.
 
-**Cantine Aperte.** The Movimento Turismo del Vino's open-cellar weekend is held at the end of May across Italy, on 30 and 31 May in 2026. Wineries that take part open their doors for tastings and visits; check which Castelli Romani estates are on the list for your year.
+**Cantine Aperte.** The [Movimento Turismo del Vino](https://movimentoturismovino.it/)'s open-cellar weekend is held at the end of May across Italy, on 30 and 31 May in 2026. Wineries that take part open their doors for tastings and visits; check which Castelli Romani estates are on the list for your year.
 
 **Fiera dei Sapori d'Italia, Frascati.** In 2026 this food and wine fair was held at Villa Torlonia in Frascati from 17 September to 4 October, with more than 100 DOC and DOCG wines on show. It is a regional fair rather than a Frascati wine festival, and its dates change from year to year.
 
@@ -132,27 +132,6 @@ The season changes which of these suits you best.
 - **Hot summer days:** the {{< gyg-link tour="848244" >}}countryside wine tasting with a private driver{{< /gyg-link >}} picks you up in Rome, so there is no train to plan, and the visit is a compact three hours with a tasting and food pairings rather than a full lunch. It is also rated 4.9.
 
 For a full comparison, see [how to choose a Frascati wine tour](/guides/choose-frascati-wine-tour/), [what Frascati wine tours cost](/guides/frascati-wine-tour-cost/) and our guide to [Rome to Frascati by train](/guides/rome-to-frascati-by-train/).
-
-## How we know
-
-<details class="guide-sources">
-<summary class="guide-sources__summary">Sources, methods and limits</summary>
-
-**Weather.** The month strip uses the WMO 1991–2020 climate normals for Roma Ciampino (WMO station 16239, 129 m), from the copy of the official WMO normals archived by NOAA's National Centers for Environmental Information. Average highs and lows are the monthly means of the daily maximum and minimum; rainfall is the monthly total, and rainy days are days with at least 1 mm. The rain series covers 25 to 26 of the 30 years and the temperature series 28 to 29. We could not find a 1991–2020 table published by the Aeronautica Militare itself, and there are no official long-term figures for Frascati. The note that Frascati is about a degree cooler is an estimate from the height difference, not a measurement. The averages are not a forecast for any particular day. The date checker shows the Open-Meteo forecast for Frascati for dates up to about two weeks ahead and these averages beyond that.
-
-**Harvest.** ARSIAL's report on the 2017 vintage, quoting Frascati producers and the president of the Consorzio Frascati; an independent Frascati visitor guide for the later picking of the Malvasia-based whites. We found no dated harvest calendar from the Consorzio itself, so the window rests on one dated vintage and the general pattern. The seasonal look of the vineyards is the usual Mediterranean vine cycle, not a Frascati-specific calendar.
-
-**Events.** The Sagra dell'Uva's official site for the 2026 programme and history; Movimento Turismo del Vino listings for Cantine Aperte; the Dire news agency for the 2026 Fiera dei Sapori d'Italia.
-
-**Tour days.** The featured tour's GetYourGuide booking calendar as captured on 13 October 2026. Calendars change and later months fill in over time, so treat the weekdays as a pattern. The Ferragosto closures come from the site's own winery research and an independent Frascati guide; we found no estate that publishes its August dates in advance.
-
-**Visitors.** Eurostat, nights spent at tourist accommodation establishments by month, Lazio, 2024 (series tour_occ_nin2m). It is a regional series led by Rome and does not count winery visits.
-
-**Tours.** Ratings and review counts from GetYourGuide on 18 November 2026; live prices are on each booking page.
-
-**Where the evidence stops.** The weather figures describe Ciampino, not Frascati's hillside farms. One dated vintage cannot pin the harvest to a week, and no figure counts visitors at the wineries. Festival dates, tour days and holiday openings change, so confirm them for your date.
-
-</details>
 
 ## Related guides
 

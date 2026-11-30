@@ -24,7 +24,7 @@ The market and a winery visit are planned differently: only the winery needs boo
 | When is the Christmas Village? | 21 November 2026 to 10 January 2027, according to the published 2026 event listing. |
 | Where is it? | Mainly the Passeggiata on Viale Vittorio Veneto, with lights leading into Frascati's historic centre. |
 | What will be there? | 30 wooden market chalets, festive food and sweets, gift stalls, a carousel, an ice rink and other entertainment. |
-| What are the advertised hours? | 9am to 10pm in the Castellinforma listing; individual stalls and activities can keep different hours. Another event site gives an 11pm closing, so check before planning on late-evening shopping. |
+| What are the advertised hours? | 9am to 10pm in the Castellinforma listing; individual stalls and activities can keep different hours. [Another event site](https://italive.it/christmas-village-frascati/) gives an 11pm closing, so check before planning on late-evening shopping. |
 | Do I need to book? | No booking is needed to walk round the market. Food, gifts, skating and other activities are paid separately. |
 | How far is it from Rome? | Direct regional trains from Roma Termini to Frascati take about 30 minutes. Check your train and the return service for your date. |
 | Can I add wine tasting? | Yes, with a winery or wine-and-food experience booked ahead that runs on your date. |
@@ -263,18 +263,6 @@ If you want a compact Italian town with Christmas lights and stalls, yes. You ca
 Allow 3–5 hours for the market and town, or 6–8 hours if you add a winery and food experience. Check train times and opening hours to see what fits.
 
 ---
-
-## Sources
-
-Event details come from the organisers or local event calendars; transport and climate information from the operators and specialist sources.
-
-- [Castellinforma, Frascati Christmas Village 2026–27](https://www.castellinforma.it/home/event/144711): dates, venue, market programme, general hours, no-booking entry and ice-rink hours.
-- [ITALIVE, Frascati Christmas Village](https://italive.it/christmas-village-frascati/): the same dates and venue, with 9am to 11pm hours, which differ from Castellinforma's 9am to 10pm.
-- [Natale in Festa, Castelli Romani 2026](https://ospitalitacastelliromani.it/eventi/): 2026 events in Frascati, Grottaferrata and Monte Porzio Catone.
-- [Castellinforma, Science Week Christmas Edition](https://www.castellinforma.it/home/event/144501): the 19 December family programme.
-- [Minardi Frascati Winery, wine tours](https://minardifrascatiwinery.com/wine-tours/) and [Merumalia, wine tours](https://www.merumalia.it/wine-tours/): each operator's general experiences; holiday availability is confirmed directly with them.
-- [Trenitalia, regional train information](https://www.trenitalia.com/en/information/travelling-on-regional-trains.html): ticket rules; always check the live timetable.
-- [Visit Castelli Romani, Frascati wines](https://www.visitcastelliromani.it/gusto/frascati-dop/): DOC and DOCG background.
 
 ## Related reading
 

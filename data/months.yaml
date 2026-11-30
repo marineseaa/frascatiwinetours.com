@@ -24,4 +24,3 @@ months:
   - { m: "Oct", high: 22.2, low: 12.4, rain: 88, guests: 4969224, sunset: "6:30 pm", line: "The harvest finishes early in the month and the Sagra dell'Uva is around the first Sunday; wetter." }
   - { m: "Nov", high: 16.9, low: 8.5, rain: 108, guests: 3580963, sunset: "4:51 pm", line: "The wettest month. Leaves turning and falling, and a quieter region." }
   - { m: "Dec", high: 12.7, low: 4.7, rain: 98, guests: 3111221, sunset: "4:40 pm", line: "Bare vines and short, cool days; a cellar-and-lunch day." }
-sources: "Temperatures and rainfall: long-term climate normals for Roma Ciampino. Busy bar: Eurostat nights spent in tourist accommodation, Lazio, 2024. Sunset: the 15th of each month in 2027, Italian time. Events: the Sagra dell'Uva's official site and Movimento Turismo del Vino. Read November 2026."

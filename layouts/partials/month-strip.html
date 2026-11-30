@@ -1,7 +1,7 @@
 {{/* month-strip.html - month-by-month weather + crowds strip for the best-time page
      (decision-blocks kit, Marina 2026-11-17; ported 2026-11-18 via casablancavalleywinetours.com).
-     Static; every figure sourced in data/months.yaml.
-     Data: {title,subtitle,legendBusy,months[{m,high,low,rain,guests,sunset,start,line}],sources}.
+     Static; figures come from data/months.yaml.
+     Data: {title,subtitle,legendBusy,months[{m,high,low,rain,guests,sunset,start,line}]}.
      Busy bar = guests / busiest month, drawn only when months carry guests. Rain, sunset and
      start lines print only when the month carries them. Used via {{< month-strip >}}. */}}
 {{ $notitle := eq (string .notitle) "true" }}{{ with hugo.Data.months }}
@@ -22,6 +22,5 @@
     {{ end }}
   </ol>
   {{ with .legendBusy }}<p class="month-legend">{{ . }}</p>{{ end }}
-  {{ with .sources }}<p class="month-sources">Sources: {{ . | markdownify }}</p>{{ end }}
 </div>
 {{ end }}

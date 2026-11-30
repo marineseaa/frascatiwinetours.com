@@ -76,7 +76,7 @@ The drawback: parts of the day are outside, and the farmhouse is a drive from th
 
 Minardi states that the Roma Termini–Frascati train ticket is not included; its page gives €2.20 each way. Check the current fare when you buy.
 
-Minardi also runs a pasta-making and wine-tasting class with the station transfer, a cellar visit and lunch, sold on GetYourGuide as the {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €79, 4.9/5 from 180+ reviews). You make ravioli, fettuccine and maltagliati over about four hours. On a rainy day, this hands-on class is the better pick of the two.
+Minardi also runs a [pasta-making and wine-tasting class](https://minardifrascatiwinery.com/wine-tours/wine-tour-pasta-making/) with the station transfer, a cellar visit and lunch, sold on GetYourGuide as the {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €79, 4.9/5 from 180+ reviews). You make ravioli, fettuccine and maltagliati over about four hours. On a rainy day, this hands-on class is the better pick of the two.
 
 ### 2. Merumalia: a shorter tasting with an indoor room for winter
 
@@ -375,14 +375,6 @@ From a base in Rome, Frascati is far simpler for a food-and-wine day: about 30 m
 Warm layers, a weatherproof coat and comfortable shoes with grip. A cellar can be chilly, and an outdoor vineyard walk can be damp even when the tasting room is heated.
 
 ---
-
-## Sources
-
-- [Minardi Frascati Winery, Traditional Wine Tour](https://minardifrascatiwinery.com/wine-tours/traditional-wine-tour/): itinerary, about four hours, transfer from Frascati station, €74 adult price, usual days, train ticket not included (checked November 2026).
-- [Minardi Frascati Winery, Pasta Making and Wine Tour](https://minardifrascatiwinery.com/wine-tours/wine-tour-pasta-making/): the class, tasting, lunch, local transfer and length.
-- [Merumalia, winery and vineyard tours](https://www.merumalia.it/en/wine-tours-2/): guided estate visit, three wines, olive oil, cheese and salami, about two hours.
-- [Freedome, cellar visit and wine tasting at Merumalia](https://freedome.it/en/activity/visit-cellar-tasting-wines-frascati/): 90-minute tasting, indoor room in winter or rain, all-year visits, access and dietary notes.
-- [Trenitalia](https://www.trenitalia.com/): official timetables and tickets; check the day's trains, especially around holidays.
 
 ## Related reading
 

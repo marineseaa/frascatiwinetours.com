@@ -52,8 +52,6 @@ There are three denominations, all sharing the same grapes and zone:
 | **Vintage on label** | Required (except sparkling) | Required | Required | Required |
 | **In a word** | Everyday | Serious | Age-worthy | Dessert |
 
-*Source: the official production rules (disciplinari) for Frascati DOC and the Frascati Superiore and Cannellino di Frascati DOCGs. The Ministry of Agriculture publishes the current texts, including any recent amendments.*
-
 ### What does DOC and DOCG mean?
 
 - **DOC** (*Denominazione di Origine Controllata*) is Italy's protected designation of origin: a defined zone, permitted grapes, yields and styles.
