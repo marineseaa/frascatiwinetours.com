@@ -34,7 +34,7 @@ Choose Frascati in December for wine, food, a compact historic centre and the se
 
 ## What makes December in Frascati different?
 
-Rome in December is busy around its famous squares, churches and shopping streets. Frascati is a smaller historic town in working wine country, where you can sit over a long lunch without a list of monuments to get through.
+Rome in December is busy around its famous squares, churches and shopping streets. Frascati is a smaller historic town in working wine country, where you can sit over a long lunch without a list of monuments to get through. If you are weighing it against a Rome wine bar, Orvieto or Cori, we compare [other wine tastings near Rome in December](/guides/wine-tasting-near-rome-december/).
 
 No single sight carries the day; the combination does. A market alone may not justify the trip if your time in Rome is short, and you can find a wine tasting closer to your hotel. A morning in a historic cellar, lunch in a local osteria and a walk through Frascati when the festive lights come on add up to a day that has little in common with sightseeing in the capital.
 

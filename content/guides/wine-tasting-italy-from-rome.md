@@ -159,6 +159,8 @@ For a guided tasting, the {{< gyg-link tour="776900" >}}Rome: Fine Wine Tasting 
 | **November** | New wine, olive harvest, *olio nuovo* | Quieter, good for food lovers |
 | **December–February** | Quiet cellars, short days | Book ahead; fewer slots |
 
+For holiday dates, trains and indoor options, see our guide to [December wine tasting near Rome](/guides/wine-tasting-near-rome-december/).
+
 ## How do you get to Frascati from Rome?
 
 - **Train:** regional train from Roma Termini, about 30 minutes; see [Rome to Frascati by train: tickets and the last train back](/guides/rome-to-frascati-by-train/).

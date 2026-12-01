@@ -273,7 +273,7 @@ A tasting in Rome is easier if you are short on time, the weather is bad or you 
 | Time | Half a day to a full day | Often a shorter activity |
 | Best reason to choose | See the estate and perhaps meet the producer | Fit a tasting into a busy Rome itinerary |
 
-If Rome is new to you and time is short, don't force a day trip because a listing calls it a must-do. If you have seen the main sights or are staying four days or more, Frascati makes a good change of pace. Our guide to [wine tasting in Italy from Rome](/guides/wine-tasting-italy-from-rome/) compares Frascati with Tuscany and Orvieto.
+If Rome is new to you and time is short, don't force a day trip because a listing calls it a must-do. If you have seen the main sights or are staying four days or more, Frascati makes a good change of pace. Our guide to [wine tasting in Italy from Rome](/guides/wine-tasting-italy-from-rome/) compares Frascati with Tuscany and Orvieto. For December specifically, see [wine tasting near Rome in December](/guides/wine-tasting-near-rome-december/).
 
 ## Booking checklist: ten things to check before you pay
 
