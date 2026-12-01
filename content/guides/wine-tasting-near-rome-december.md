@@ -14,7 +14,6 @@ ogImage: /images/castelli-romani-winter-wine-tasting.webp
 
 December works well for wine tasting near Rome if you choose a tasting with a cellar and a meal, and treat the vineyard walk as a bonus. Frascati, about 30 minutes from Roma Termini by regional train, is the simplest place to visit a working wine estate without a car: book a guided visit that includes the transfer from Frascati station. If you have only an evening, or the forecast is wet, a hosted wine bar tasting in central Rome keeps you indoors. Orvieto and Cori suit keener wine travellers who can give up a whole day and arrange the last stretch to the winery. Whatever you choose, confirm your exact date first: 8, 25 and 26 December are public holidays, and the sun sets at about 4:40 pm.
 
-<img class="hook-image" src="/images/castelli-romani-winter-wine-tasting.webp" alt="Glasses of white wine, bread and olive oil by candlelight in a vaulted stone wine cellar on a December evening" width="1200" height="900">
 <!--more-->
 
 Picture the good version of this day: a cool morning train out of the city, a short walk through a hill town, an old cellar, local white wine with cheese or porchetta, and a long farmhouse lunch. Then picture the other version: a picturesque but locked winery outside town, fading light at half past four and no taxi booked. A little planning gets you the first one.
