@@ -129,7 +129,7 @@ The season changes which of these suits you best.
 
 - **Spring, early summer and harvest time:** the {{< gyg-link tour="410821" >}}town walk and farmhouse lunch{{< /gyg-link >}} starts with a guided stroll through Frascati, then moves to a family farmhouse for the vineyard, the old cellar, three wines and a chef's lunch. It takes about four hours, meets outside Frascati station, and is rated 4.9 from more than 500 reviews.
 - **Winter and wet days:** the {{< gyg-link tour="601703" >}}pasta masterclass and wine tour at the farmhouse{{< /gyg-link >}} swaps the town walk for a hands-on class with the farmhouse chef, so more of the day is spent indoors. It is rated 4.9 on GetYourGuide.
-- **Hot summer days:** the {{< gyg-link tour="848244" >}}countryside wine tasting with a private driver{{< /gyg-link >}} picks you up in Rome, so there is no train to plan, and the visit is a compact three hours with a tasting and food pairings rather than a full lunch. It is also rated 4.9.
+- **Hot summer days:** the {{< gyg-link tour="848244" >}}countryside wine tasting with a private driver{{< /gyg-link >}} picks you up in Rome, so there is no train to plan, and the visit is a compact three hours with a tasting and food pairings rather than a full lunch. It is also rated 4.8.
 
 For a full comparison, see [how to choose a Frascati wine tour](/guides/choose-frascati-wine-tour/), [what Frascati wine tours cost](/guides/frascati-wine-tour-cost/) and our guide to [Rome to Frascati by train](/guides/rome-to-frascati-by-train/).
 

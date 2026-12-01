@@ -1,21 +1,25 @@
 ---
-title: 'Frascati at Christmas 2026: Markets, Wine Tastings and a Day Trip from Rome'
-description: 'Plan Christmas in Frascati in 2026: Christmas Village dates and hours, nearby festive events, winter wine tastings, trains from Rome, December weather and two easy day-trip plans.'
+title: 'Frascati at Christmas 2026: Christmas Markets Near Rome, Wine and Day Trips'
+description: 'Christmas markets near Rome in 2026: Frascati Christmas Village dates and hours, the Grottaferrata villa markets and Catone Divino, winter wine tastings, trains from Rome and three day-trip plans.'
 type: guides
 date: '2026-11-24'
-dateModified: November 2026
+dateModified: December 2026
 featuredTourId: '410821'
 exploreGroup: guides
 exploreTitle: Frascati at Christmas 2026
 weight: 9
 autoWidgetAfterSections: 1
-ogImage: /images/hero.webp
+ogImage: /images/frascati-christmas-market-dusk.webp
 ---
 
 Frascati is one of the easiest Christmas outings from Rome: a hill town about 30 minutes from Roma Termini by direct regional train, where you can browse wooden market stalls, taste the local white wine and sit down to a long lunch without turning the day into a major excursion. The Frascati Christmas Village is listed for 21 November 2026 to 10 January 2027, with 30 wooden chalets along Viale Vittorio Veneto, lights leading into the old centre and a traditional carousel. The organiser's listing gives 9am to 10pm as the general market hours and says no booking is needed to go in ([Castellinforma event listing](https://www.castellinforma.it/home/event/144711)).
 <!--more-->
 
-The market and a winery visit are planned differently: only the winery needs booking. The Christmas stalls sit in the walkable centre, while vineyard estates are usually outside town and not a walk from the station. If wine tasting is the reason for your trip, choose the tour and its meeting point first, then fit the market around it. This is an independent travel guide, not the official Christmas Village website, and event details were checked in November 2026, so confirm them with the organisers before you travel.
+The market and a winery visit are planned differently: only the winery needs booking. The Christmas stalls sit in the walkable centre, while vineyard estates are usually outside town and not a walk from the station. If wine tasting is the reason for your trip, choose the tour and its meeting point first, then fit the market around it. This is an independent travel guide, not the official Christmas Village website, and event details were last checked on 1 December 2026, so confirm them with the organisers before you travel.
+
+Of the Christmas markets near Rome in the Castelli Romani hills, Frascati is the one you can reach without a car and visit on any day of the season. Two other events in December 2026 suit narrower plans: the Christmas Village at Villa Ferrata in Grottaferrata (5–8 and 11–13 December) for families with young children, and *Catone Divino* at the wine museum in Monte Porzio Catone (11–13 December) for wine lovers. Both need onward transport from a station.
+
+<img class="hook-image" src="/images/frascati-christmas-market-dusk.webp" alt="Wooden Christmas market chalets with string lights along a tree-lined promenade in an Italian hill town at dusk" width="1200" height="675">
 
 ## Frascati Christmas Village 2026: dates, hours and travel
 
@@ -54,6 +58,8 @@ The centrepiece of the Christmas Village is the Passeggiata on Viale Vittorio Ve
 
 Walk the full length of the stalls before you buy anything. You get a better idea of what is distinctive and still leave time for the town itself. If you are carrying wine or edible gifts back to Rome, bring a small, sturdy bag.
 
+For food souvenirs, look for clearly labelled local products such as Frascati wine, olive oil or packaged sweets, and don't assume everything on a Christmas stall was made in town. If you fly home with bottles or oil, check your airline's liquid rules and your home country's customs allowance before you buy. For a serious wine purchase, a producer tasting where staff can explain the styles and arrange shipping is usually more useful than a bottle picked by its label at a stall.
+
 ### 2. Follow the lights towards the historic centre
 
 The lights continue into Frascati's old town. Stop at Piazza San Pietro, with its cathedral, and wander the narrow streets and café terraces when the weather allows. You are not here to tick off a dozen monuments; the pleasure is watching a working Italian town move into the evening.
@@ -64,28 +70,61 @@ The 2026 programme advertises a traditional carousel and publishes ice-rink hour
 
 If you are visiting with children, leave spare time for rides. A wine tasting with a fixed start is hard to move once the children have spotted the carousel.
 
+<img class="hook-image" src="/images/frascati-christmas-carousel-evening.webp" alt="A lit carousel and Christmas garlands in a cobbled hill-town street below a baroque church on a December evening" width="1200" height="900" loading="lazy">
+
 ### 4. Try seasonal snacks, and save room for a proper meal
 
 Hot chocolate and seasonal sweets are good reasons to stop at the stalls. For a more local meal, look for a **fraschetta** (a traditional wine bar serving the local wine with simple food) or a restaurant cooking Roman and Castelli Romani dishes. Typical things to order are porchetta, cured meats, cheeses, rustic bread and a glass of Frascati Superiore. Menus vary, and some fraschette work differently from full-service restaurants, so check whether food is cooked on site, brought in or ordered separately. Our guide to [what to eat with Frascati wine](/guides/what-to-eat-with-frascati-wine/) covers the local dishes.
 
-## Christmas events in Frascati and the Castelli Romani: 2026 dates
+## Christmas markets near Rome in the Castelli Romani: 2026 dates
 
-Besides the main Frascati market, the nearby hill towns hold their own festive events. They are not one walkable venue. Grottaferrata and Monte Porzio Catone are a short drive away, but if you arrive by train, check the onward bus or book a taxi.
+Besides the main Frascati market, the nearby hill towns hold their own festive events. They are not one walkable venue. Grottaferrata and Monte Porzio Catone are a short drive from Frascati, but if you arrive by train, check the onward bus or book a taxi.
 
 | Date | Event | Location | Why consider it |
 |---|---|---|---|
 | 21 Nov 2026–10 Jan 2027, 9am–10pm | Frascati Christmas Village | Viale Vittorio Veneto and the town centre, Frascati | The main Christmas-market outing; no booking needed. |
-| 28–29 Nov, 10am–8pm | Christmas Market at Villa Grazioli | Grottaferrata | Free entry; artisan stalls, nativity crafts, food and music in a historic villa. |
 | 4 Dec, 6pm | Frascati Poesia award ceremony | Scuderie Aldobrandini, Frascati | A cultural evening; no market shopping. |
-| 5–8 and 11–13 Dec | Christmas Village at Villa Ferrata | Grottaferrata | Free entry; artisan huts, Father Christmas, workshops and performances. |
+| 5–8 and 11–13 Dec, 10:30am–9pm | Christmas Village at Villa Ferrata | Grottaferrata | Free entry; artisan huts, Father Christmas, workshops and performances. |
 | 6 Dec, 6pm and 7:15pm | Roma Gospel Voices | Sala Borbone, Villa Tuscolana, Frascati | A festive evening concert; book by phone or email. |
 | 11–13 Dec, from 5pm Fri and Sat, 6pm Sun | *Catone Divino*: Christmas in the wine cellar | Museo del Vino, Monte Porzio Catone | Tastings for wine lovers; booking required. |
 | 19 Dec, afternoon | Science Week Christmas Edition | Mura del Valadier, Frascati | Free science workshops for ages 3–8 and 9+; booking required. |
 
-The regional **Natale in Festa 2026** programme lists free entry to the Villa Grazioli and Villa Ferrata markets, while some events need a reservation, and the wine-museum event requires one. For changes, see the [Natale in Festa schedule](https://ospitalitacastelliromani.it/eventi/) and the [Science Week event listing](https://www.castellinforma.it/home/event/144501).
+The regional [Natale in Festa 2026 programme](https://ospitalitacastelliromani.it/eventi/) lists free entry to the Villa Ferrata village, while some events need a reservation, including the wine-museum event. The Science Week details are in the [Castellinforma listing](https://www.castellinforma.it/home/event/144501).
 
-**Extra stop for wine lovers:** *Catone Divino* on 11–13 December pairs well with this trip, with tastings from local producers in a wine-museum setting. Arrange transport before you plan to combine it with the Frascati market, and treat it as a tasting event: it does not replace a guided winery visit.
+**Already over for 2026:** the two-day Christmas market at Villa Grazioli in Grottaferrata ran on 28–29 November. It filled the rooms of a historic villa with handmade ceramics, jewellery, textiles and nativity makers, with a reservable shuttle from Frascati station. If you are planning for next year, look for it in the Natale in Festa programme in the autumn, because a two-day event leaves no room to move your date.
 
+### Villa Ferrata Christmas Village: the family choice
+
+Park Hotel Villa Ferrata, at Via Tuscolana 287 in Grottaferrata, opens its grounds from 10:30am to 9pm on 5–8 and 11–13 December 2026, including the 8 December public holiday. Entry is free and parking is inside the villa. The programme lists artisan huts, street food and festive sweets, a Father Christmas house (*Casa di Babbo Natale*), children's workshops, roaming performers, concerts and light displays.
+
+Before you go with children, ask the venue:
+
+- Whether Father Christmas has set appearance times or needs a separate booking.
+- The ages, places and booking method for the workshops, and whether they cost extra.
+- Whether the paths suit a stroller, and where the toilets are; a historic villa is not always step-free.
+
+The evening activities are outdoors, so bring warm layers. Grottaferrata is not on the Frascati train line, so arrange the transfer both ways before you travel. Make the villa the main outing of the day: adding a winery and Frascati's town centre on the same day usually means more time in transit than at the stalls.
+
+<img class="hook-image" src="/images/castelli-romani-villa-christmas-village.webp" alt="Families walking between lit wooden Christmas huts in the grounds of a historic villa at dusk, with umbrella pines behind" width="1200" height="900" loading="lazy">
+
+### Catone Divino: a Christmas wine weekend in Monte Porzio Catone
+
+*Catone Divino* is based at the Museo del Vino, in the former railway station at Piazza Trieste 11, Monte Porzio Catone. It is a booked wine programme, not a drop-in Christmas market. Book by email at info@museodelvinompc.it, according to the [Natale in Festa listing for the event](https://ospitalitacastelliromani.it/eventi/index.php/natale-in-festa-2026/museo-del-vino/).
+
+| Date and time | What happens | Good to know |
+|---|---|---|
+| Fri 11 Dec, 5pm | Guided visit to the wine museum, the town's nativity and diorama exhibition, and the Antiche Casette and Gabriele Pulcini wineries | Booking required |
+| Sat 12 Dec, 5pm | Visit and tastings at Villa Simone and Olivella | Booking required; ask about the meeting point |
+| Fri 11 and Sat 12 Dec, from 6pm | Producers' tasting stands at the wine museum, with the Frascati wine consortium | €12 for a glass with seven tastings and an aperitivo plate |
+| Sun 13 Dec, 6pm | Tastings and talks on the new season's olive oil | The focus moves from wine to oil |
+
+The tasting stands bring together Villa Simone, Borgo del Cedro, Gabriele Pulcini, Antiche Casette, Casata Mergé, Poggio Le Volpi, Cantina Ribelà and Cantine Santa Benedetta. Taking part in this weekend does not mean a producer opens for walk-in tastings at other times. Ask about the language of the guided visits when you book, and arrange a taxi or driver for the return if you are drinking. It pairs well with the Frascati market on the same day only if you have transport sorted, and it does not replace a guided winery visit.
+
+<img class="hook-image" src="/images/castelli-romani-winter-wine-tasting.webp" alt="Glasses of white wine, bread and olive oil by candlelight in a vaulted stone wine cellar on a December evening" width="1200" height="900" loading="lazy">
+
+### Castel Gandolfo, Ariccia, Marino and the other towns
+
+Castel Gandolfo, Ariccia, Marino, Albano and the other Castelli Romani towns put up lights and hold festive events most years, but none had published a 2026 Christmas-market programme by 1 December. Don't plan a detour around last year's dates: check the town's own listings a few days before you go. A village with lights does not always have a market on your date.
 ## Wine tasting in Frascati at Christmas: what is possible?
 
 **Wine tasting works well in winter, but wineries do not take walk-ins as a rule.** Frascati has established winery operators offering tours, tastings and food experiences, including [Minardi Frascati Winery](https://minardifrascatiwinery.com/wine-tours/) and [Merumalia](https://www.merumalia.it/wine-tours/). Their general programmes are online, but their Christmas 2026 departures, holiday hours and inclusions are not published, so confirm them before you book. For January and February, indoor tastings and short daylight, see [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/).
@@ -97,13 +136,15 @@ The regional **Natale in Festa 2026** programme lists free entry to the Villa Gr
 | Guided town walk, cellar and tasting with a farmhouse lunch | First-timers who want history and wine without planning every stop, and couples or groups wanting a slow day | Meeting point, meal size, dietary alternatives, indoor time, language, holiday service | {{< gyg-link tour="410821" >}}From Rome: Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} (from €84, 4.9/5 from 500+ reviews) |
 | Vineyard estate visit with a pasta class | Wine lovers interested in how the wine is made, and anyone who prefers a hands-on activity | Station transfer, indoor backup, winter vineyard conditions, participant ages | {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from €84, 4.9/5 from 180+ reviews) |
 | Pasta class with wine in a town cellar | Rainy-day visits close to the market | The indoor setting, the 100 steps on the approach, wine versus cooking emphasis, duration | {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}} (from €35, 4.9/5 from 1,100+ reviews) |
-| Private driver and winery | Small groups who want door-to-door transport | Pickup address in Rome, total group price, waiting time and return trip | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} (from €139, 4.9/5 from 60+ reviews) |
+| Private driver and winery | Small groups who want door-to-door transport | Pickup address in Rome, total group price, waiting time and return trip | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} (from €139, 4.8/5 from 60+ reviews) |
 
 **The most common booking mistake** is reading "Frascati wine tour from Rome" and assuming a Rome pickup is included. Some experiences expect you to take the train yourself and meet the guide in Frascati: the {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} meets outside Frascati station, and the train is not included. Others, such as the {{< gyg-link tour="848244" >}}private-driver tasting{{< /gyg-link >}}, collect you in Rome. Check the meeting point and whether your train fare is included before you pay. Our guide to [choosing a Frascati wine tour](/guides/choose-frascati-wine-tour/) compares them in more detail.
 
 ### Why visit a winery when the vines are bare?
 
 Wine tasting is about more than vineyard photos. The cellar, the people making the wine, the production story and the food pairings are just as good in December. What you will not see is harvest work: the autumn grape harvest is over, and winter vines look stark next to the green or golden scenery of warmer months.
+
+<img class="hook-image" src="/images/frascati-wine-tours-from-rome-hook.webp" alt="Bottles of local wine, olive oil and preserves on a dresser in a lamp-lit Frascati farmhouse cellar" width="1200" height="630" loading="lazy">
 
 Ask to taste Frascati DOC, the often more structured Frascati Superiore DOCG, and Cannellino di Frascati DOCG, a sweet style that makes a good festive dessert pairing. Each is a separate protected designation ([Visit Castelli Romani](https://www.visitcastelliromani.it/gusto/frascati-dop/) and [Valoritalia](https://www.valoritalia.it/vini/frascati-superiore-docg/)). Our [Frascati wine guide](/guides/frascati-wine-guide/) explains the styles.
 
@@ -119,7 +160,7 @@ Ask to taste Frascati DOC, the often more structured Frascati Superiore DOCG, an
 
 For more detail, see our [Frascati wine tours guide](/) and compare what each operator lists, instead of booking from the photographs alone.
 
-## An easy Christmas day trip from Rome: two workable itineraries
+## An easy Christmas day trip from Rome: three workable itineraries
 
 The examples below are planning templates. Recheck trains and tour start times for your date.
 
@@ -142,6 +183,17 @@ The examples below are planning templates. Recheck trains and tour start times f
 
 **Good choice for:** couples, food lovers and visitors who want more than market shopping. **Possible downside:** tour start times can be limited, and a vineyard estate may need transport beyond the train.
 
+Some winery experiences include the short transfer from Frascati station but not the train from Roma Termini. Minardi's traditional wine tour, for example, describes a car or minivan transfer from Frascati station to the farmhouse and back. If only an evening tasting is free on your date, or the return trains are awkward, drop the market or the winery: one unhurried visit is better than two rushed ones.
+
+### Option C: Villa Ferrata with children (one venue, 5–8 or 11–13 December)
+
+- **Before you travel:** check the Villa Ferrata programme, workshop places and access for strollers.
+- **Late morning or early afternoon:** travel to Grottaferrata by a route you have checked or with a pre-booked driver.
+- **At the villa:** spend the time on the Father Christmas house, the craft workshops, snacks and the performers.
+- **Late afternoon:** stay for the lights if the children still have energy, then return with the transport you arranged.
+
+This suits families with young children. You won't see Frascati itself and the transfer needs planning, but the children aren't dragged between several small towns.
+
 ## How to get from Rome to Frascati at Christmas
 
 ### By train: usually the simplest option
@@ -149,6 +201,8 @@ The examples below are planning templates. Recheck trains and tour start times f
 Start at Roma Termini and search for "Frascati" as your destination on the [Trenitalia website](https://www.trenitalia.com/en.html) or app. The direct regional journey takes about 30 minutes, although departures and gaps in the timetable vary by day. Frascati station sits below the historic centre, so expect an uphill walk on arrival. Fares are a few euros one way; check the live booking engine for your date ([Rome2Rio route reference](https://www.rome2rio.com/Train/Roma-Termini/Frascati)).
 
 **Check the return as carefully as the outward train.** Sunday and public-holiday service can be less frequent than on weekdays, so find the last practical train back before you stay for the lights. Trenitalia's winter timetable changes on 13 December 2026, so check trains after that date again. Our [Rome to Frascati by train](/guides/rome-to-frascati-by-train/) guide covers tickets, platforms and the walk up.
+
+<img class="hook-image" src="/images/frascati-station-december-evening.webp" alt="A red and white regional train at a small station below a hill town lit with Christmas lights on a December evening" width="1200" height="675" loading="lazy">
 
 For tickets, follow the rules for the ticket you buy: Trenitalia's current guidance treats regional digital and paper tickets differently, including how they are validated ([Trenitalia regional-ticket guidance](https://www.trenitalia.com/en/information/travelling-on-regional-trains.html)).
 
@@ -158,7 +212,7 @@ A car is most useful when your plan includes a winery estate outside town or sev
 
 ### Can I combine Frascati, Grottaferrata and Monte Porzio Catone without a car?
 
-It is possible on some dates, but hard to do on the spur of the moment. The towns are close on a map, yet buses can be infrequent, indirect or sparse on weekends and holidays. If you want the Frascati market and *Catone Divino*, book a driver or check the bus connections in advance. Otherwise, pick one town and spend your time there.
+It is possible on some dates, but hard to do on the spur of the moment. The towns are close on a map, yet buses can be infrequent, indirect or sparse on weekends and holidays. On 11–13 December, Villa Ferrata, *Catone Divino* and the Frascati market are all running, but Catone Divino starts in the evening and the three venues are in three different towns. If you want the Frascati market and *Catone Divino*, book a driver or check the bus connections in advance. Otherwise, pick one main event and add Frascati's town-centre market only if your timing allows it.
 
 ## Christmas opening hours: 24, 25, 26 and 31 December
 
@@ -178,7 +232,14 @@ How to plan around them:
 
 Frascati is a hill town southeast of Rome. December highs average around 12°C (about 54°F) at Ciampino, the nearest weather station, and mornings and evenings are colder. Rain and wind are common enough to plan for. That is a climate average; for the month-by-month figures, see our [best time to visit Frascati](/guides/best-time-to-visit-frascati/) guide.
 
-Bring a warm, rain-resistant outer layer, comfortable shoes with good grip and a compact umbrella. A scarf and gloves help when you wait outdoors after sunset. Leave delicate shoes in Rome: historic paving, slopes and rain are a slippery mix. If your tour includes a vineyard walk, ask about footwear and whether the ground will be muddy.
+Bring a warm, rain-resistant outer layer, comfortable shoes with good grip and a compact umbrella. A scarf and gloves help when you wait outdoors after sunset. Leave delicate shoes in Rome: historic paving, slopes and rain are a slippery mix. If your tour includes a vineyard walk, ask about footwear and whether the ground will be muddy. Don't plan on snow: a December day here is more often damp and chilly, or bright and crisp.
+
+Also worth packing for a market evening:
+
+- A charged phone with an offline map and your return train saved, for the walk back to the station after dark.
+- A payment card and some cash, because payment options vary by stall.
+- A small bag for fragile gifts, pastries and packaged local products.
+- For children, a plan for a warm indoor break, such as a café, so they aren't left waiting outside in the cold evening.
 
 **Timing tip:** in December it is dark by late afternoon. The Christmas lights look their best early as a result, but you have less daylight for sightseeing after a winery lunch. Work backwards from your train home.
 
@@ -189,6 +250,8 @@ Bring a warm, rain-resistant outer layer, comfortable shoes with good grip and a
 **Cannellino di Frascati.** This local sweet wine is a good choice if you are finishing a meal with dessert. It is a protected DOCG wine, not simply a sweetened dry Frascati.
 
 **Porchetta and savoury snacks.** Pork, cheeses and cured meats are the classic regional accompaniments. If you are vegetarian, ask what the kitchen can provide before booking a food-focused tour.
+
+<img class="hook-image" src="/images/frascati-christmas-market-food.webp" alt="A porchetta sandwich, panettone, biscuits, hot chocolate and mulled wine on a Christmas market counter under string lights" width="1200" height="900" loading="lazy">
 
 **Seasonal sweets, hot chocolate and mulled wine.** These are among the items advertised for the market. The range and prices vary by stall, so treat them as things to look for.
 
@@ -204,9 +267,9 @@ If you are paying for only one substantial food experience, a booked tasting wit
 
 **Travellers on a budget:** you can walk round the Christmas Village without booking, and the train costs a few euros. You can enjoy Frascati without paying for a guided tasting. Skating, refreshments, shopping and organised wine experiences cost extra.
 
-## Is Frascati better than Rome's Christmas markets?
+## Is Frascati better than Piazza Navona and Rome's Christmas markets?
 
-They are different outings. Choose Rome if you want to stay close to the major sights and skip any transport planning. Choose Frascati if the journey is part of the pleasure: a smaller hill town, local wine, a proper lunch and Christmas stalls, with a change of scenery.
+They are different outings. Choose Rome if you want to stay close to the major sights and skip any transport planning. Rome's best-known seasonal market is the Festa della Befana in Piazza Navona, which usually runs through December to Epiphany on 6 January; check Roma Capitale's programme for the 2026–27 dates. Choose Frascati if the journey is part of the pleasure: a smaller hill town, local wine, a proper lunch and Christmas stalls, with a change of scenery.
 
 If you have only two days in Rome and have never seen the Colosseum, the Vatican or the central neighbourhoods, Frascati may not be the best use of your time. If you have already seen the big sights, or have a spare afternoon, it makes a good change of pace.
 
@@ -224,7 +287,23 @@ Frascati at Christmas is half an hour on the train, a stroll through a decorated
 
 ### When does the Frascati Christmas Village start in 2026?
 
-On 21 November 2026, and the listed season runs until 10 January 2027. The market is on Viale Vittorio Veneto and in the historic centre. Check the hours of any specific attraction separately.
+It opened on 21 November 2026 and the listed season runs until 10 January 2027, with general hours of 9am to 10pm. The market is on Viale Vittorio Veneto and in the historic centre. Check the hours of any specific attraction separately.
+
+### What is the best Christmas market near Rome without a car?
+
+The Frascati Christmas Village. A direct regional train from Roma Termini takes about 30 minutes, and the stalls are a walk uphill from the station. The Grottaferrata and Monte Porzio Catone events need a bus, taxi or driver for the last stretch.
+
+### How many stalls does the Frascati Christmas Village have?
+
+The 2026 listing describes 30 wooden chalets along the Viale Vittorio Veneto promenade. Which stallholders take part can change during the season.
+
+### Which Christmas market near Rome is best for children?
+
+Villa Ferrata in Grottaferrata has the programme aimed at children, with a Father Christmas house, workshops and performers on 5–8 and 11–13 December 2026. Frascati suits families who want a simpler train-and-town outing with a carousel.
+
+### Is the Villa Grazioli Christmas market open in December?
+
+No. In 2026 it was a two-day event on 28–29 November, and it is over for this year.
 
 ### Is the Frascati Christmas market free?
 
@@ -253,6 +332,14 @@ The Christmas Village's published programme lists ice-rink hours, but check tick
 ### Is Frascati open on Christmas Day?
 
 The market season covers Christmas, but that does not tell you the Christmas Day hours of every stall, café or winery. Confirm the places you need and check the public-holiday train timetable.
+
+### Is the Frascati Christmas market open after New Year?
+
+The listed season continues until 10 January 2027. Individual attractions may finish earlier, so check them if you are going after 6 January.
+
+### Do I need to speak Italian at the markets?
+
+For browsing, not really: a few simple phrases and pointing are usually enough, and some cash helps where a stall doesn't take cards. For guided wine visits such as Catone Divino, confirm the language when you book.
 
 ### Is Frascati worth visiting if I don't drink wine?
 
