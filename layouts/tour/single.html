@@ -161,8 +161,8 @@
 
         {{- with $tour.sampleReviews -}}
         <section class="tour-section tour-reviews">
-          <h2>What Travelers Say</h2><p>Summaries of individual GetYourGuide guest reviews.</p>
-          <p class="tour-reviews-summary">Rated <strong>{{ printf "%.1f" $tour.rating }}/5</strong> by {{ lang.FormatNumber 0 $tour.reviewCount }} verified GetYourGuide travelers.</p>
+          <h2>What Travelers Say</h2><p>Summaries of individual guest reviews.</p>
+          <p class="tour-reviews-summary">Rated <strong>{{ printf "%.1f" $tour.rating }}/5</strong> by {{ lang.FormatNumber 0 $tour.reviewCount }} verified travelers.</p>
           <div class="tour-reviews-list">
             {{- range first 3 . -}}
             {{- if .text -}}
@@ -233,7 +233,6 @@
             Check Availability & Book
           </a>
 
-          <p class="tour-booking-note">You'll be redirected to our secure booking partner to complete your booking.</p>
         </div>
 
         {{- with $tour.badges -}}
