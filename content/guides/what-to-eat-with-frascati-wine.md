@@ -195,13 +195,13 @@ Our guide to [Frascati wine tasting with lunch](/guides/frascati-wine-tasting-wi
 | Experience | Format | Best for | Price tier | Our pick on GetYourGuide |
 |---|---|---|---|---|
 | **Half-day Frascati wine tour with farmhouse lunch** | Town walk, tasting of three wines and a chef's lunch at a family farmhouse | First-timers, food lovers | Mid | {{< gyg-link tour="410821" >}}From Rome: Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}}, from €84, 4.9/5 (535 reviews) |
-| **Pasta-making class with wine in a town cellar** | Hands-on pasta class with two wines, meeting at the Frascati sign outside the station | Budget, families | Budget | {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}}, from €35, 4.9/5 (1,183 reviews) |
+| **Pasta-making class with wine in a town cellar** | Hands-on pasta class with two wines, meeting at the Frascati sign outside the station | Budget, families | Budget | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}}, from €53, 4.9/5 (1,200+ reviews) |
 | **Pasta masterclass and wine tour in the vineyard** | Make three pasta shapes with a chef, visit the vineyard and cellar, then lunch with the farmhouse wines | Hands-on foodies | Mid | {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}}, from €84, 4.9/5 (188 reviews) |
 | **Castelli Romani day with a fraschetta lunch** | Lakes, villages and a fraschetta lunch, with transport from Rome | Seeing more of the hills | Upper | {{< gyg-link tour="1239718" >}}Rome: Experience the Castelli Romani Among Lakes, Villages and Flavors{{< /gyg-link >}}, 5.0/5 (10 reviews; a new listing) |
 
 *Ratings and prices change often; these are GetYourGuide figures checked on 6 November 2026. The Castelli Romani day has only ten reviews so far, so read them before you book.*
 
-Our pick for a first visit is the {{< gyg-link tour="410821" >}}€84 farmhouse lunch tour{{< /gyg-link >}}, because it puts the wine and a full Castelli lunch at one family table. On a tighter budget, the {{< gyg-link tour="415496" >}}€35 town pasta class{{< /gyg-link >}} gives you a meal and two wines in about two and a half hours; choose the {{< gyg-link tour="601703" >}}vineyard pasta masterclass{{< /gyg-link >}} at €84 if cooking matters more to you than the town walk.
+Our pick for a first visit is the {{< gyg-link tour="410821" >}}€84 farmhouse lunch tour{{< /gyg-link >}}, because it puts the wine and a full Castelli lunch at one family table. On a tighter budget, the {{< gyg-link tour="415496" >}}€53 town pasta class{{< /gyg-link >}} gives you a meal and two wines in about two and a half hours; choose the {{< gyg-link tour="601703" >}}vineyard pasta masterclass{{< /gyg-link >}} at €84 if cooking matters more to you than the town walk.
 
 ## How to pair Frascati at home
 

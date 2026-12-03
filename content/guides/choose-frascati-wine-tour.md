@@ -11,7 +11,7 @@ weight: 10
 ogImage: /images/choose-frascati-wine-tour-hook.webp
 ---
 
-For most visitors, the best Frascati wine tour is the half-day farmhouse tour with lunch: a town walk, a family winery, three wines and a chef-cooked meal in four hours, from €84. Choose the farmhouse pasta class if you want to cook, the €35 town class if budget matters most, or a private driver if you want a pickup in Rome.
+For most visitors, the best Frascati wine tour is the half-day farmhouse tour with lunch: a town walk, a family winery, three wines and a chef-cooked meal in four hours, from €84. Choose the farmhouse pasta class if you want to cook, the €53 town class if budget matters most, or a private driver if you want a pickup in Rome.
 <!--more-->
 
 ## Start with your non-negotiable
@@ -26,7 +26,7 @@ Frascati is Rome's nearest wine country, about 30 minutes by regional train from
 |---|---|---|
 | **Best overall** | Half-Day Frascati Wine Tour with Farmhouse Lunch | Town walk, family winery and lunch in one booking |
 | **Town and winery with a small group** | Classic Half-Day Wine Tour in Frascati with Lunch | Groups of up to 10, winemaker-led visit, lunch |
-| **Best value** | Pasta Making, Premium Wine Tasting and Roman Wine Cave | From €35 with a full meal and two wines |
+| **Best value** | 4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar | From €53 with a full meal and two wines |
 | **Best cooking class** | Pasta Masterclass & Wine Tour in the Vineyard | You cook among the vines, then eat it with estate wines |
 | **Best private** | Wine Tasting Tour with Private Driver | Pickup and return in Rome, no train to plan |
 | **Best active** | Frascati Vineyard Bike Tour with Train Tickets | E-bike, train from Rome and a vineyard tasting |
@@ -56,7 +56,7 @@ We compared the Frascati wine tours sold on GetYourGuide and Viator, plus the ma
 | {{< gyg-link tour="410821" >}}Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} | Small group: town walk and farmhouse winery | 4 h | Outside Frascati station | No | Chef's farmhouse lunch | 4.9/5 (534, GetYourGuide) | €84 |
 | {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati with Lunch{{< /viator-link >}} | Small group of up to 10: town and family winery | 5 h | Frascati station (Tor Vergata station on Saturdays) | No | Lunch | 4.7/5 (175, Viator) | €90 |
 | {{< gyg-link tour="601703" >}}Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} | Cooking class and winery, up to 15 | 4 h | Outside Frascati station | No | Lunch of the pasta you make | 4.9/5 (188, GetYourGuide) | €84 |
-| {{< gyg-link tour="415496" >}}Pasta Making, Premium Wine Tasting and Roman Wine Cave{{< /gyg-link >}} | Cooking class in a town cellar | 2.5 h | At the Frascati sign outside the station | No | Homemade meal, two wines | 4.9/5 (1,183, GetYourGuide) | €35 |
+| {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} | Cooking class in a town cellar | 2.5 h | At the Frascati sign outside the station | No | Homemade meal, two wines | 4.9/5 (1,200+, GetYourGuide) | €53 |
 | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} | Private, with driver | 3 h | Pickup in Rome | Not needed | Snacks | 4.8/5 (67, GetYourGuide) | €139 |
 | {{< viator-link tour="161088P16" >}}Countryside Wine Tasting with Local Family & Food Pairing{{< /viator-link >}} | Private, minimum two people | 3 h 15 min | Pickup in Rome | Not needed | Food pairing and olive oil | 4.7/5 (86, Viator) | €92 |
 | {{< viator-link tour="133210P18" >}}Frascati Vineyard Bike Tour with Train Tickets{{< /viator-link >}} | E-bike group of up to 15 | 6 h | Meeting point in Rome | Yes | Tasting only, no lunch | 5.0/5 (10, Viator) | €183 |
@@ -81,7 +81,7 @@ The {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati wi
 
 ## Best value: the town pasta-and-wine-cave class
 
-The {{< gyg-link tour="415496" >}}Pasta Making, Premium Wine Tasting and Roman Wine Cave class{{< /gyg-link >}} (from €35, 4.9/5 from 1,183 reviews) costs less than half the price of the farmhouse tours. You make pasta in a historic cellar in town, taste two wines, visit the wine cave and eat a homemade meal in two and a half hours.
+The {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from €53, 4.9/5 from 1,200+ reviews) costs about €30 less than the farmhouse tours. You make pasta in a historic cellar in town, taste two wines, visit the wine cave and eat a homemade meal in two and a half hours.
 
 **Check before booking:** the listing describes 100 steps without a lift. That matters more than the low price if stairs are difficult for anyone in your party. It is a cooking class with wine, and there is no vineyard visit.
 
@@ -158,7 +158,7 @@ Book these for the lakes, villages and photos, and one of the tours above for th
 
 ## Budget for the journey and the meal
 
-Starting prices checked on 13 October 2026 were €84 for the farmhouse lunch tour, €84 for the farmhouse pasta class, €139 for the private-driver tasting and €35 for the town cooking class, all per person. On Viator on 23 October 2026, the Classic Half-Day tour started at €90, the private countryside tasting at €92 and the bike tour at €183 per person. Displayed amounts are rounded to whole euros. Add the train where required, and look at the final total for your party. The extras, group-size pricing and cancellation terms are in our guide to [Frascati wine tour cost and how to book](/guides/frascati-wine-tour-cost/).
+Starting prices checked on 13 October 2026 were €84 for the farmhouse lunch tour, €84 for the farmhouse pasta class and €139 for the private-driver tasting, all per person; the town cooking class started at €53 when we rechecked it on 3 December 2026, and prices can change. On Viator on 23 October 2026, the Classic Half-Day tour started at €90, the private countryside tasting at €92 and the bike tour at €183 per person. Displayed amounts are rounded to whole euros. Add the train where required, and look at the final total for your party. The extras, group-size pricing and cancellation terms are in our guide to [Frascati wine tour cost and how to book](/guides/frascati-wine-tour-cost/).
 
 A listing's starting price may not apply to your time slot, because dates, participants and selected options can change what you pay. Compare the complete bookings you could take, with the inclusions open side by side.
 

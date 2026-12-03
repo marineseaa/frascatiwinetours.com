@@ -90,7 +90,7 @@ The {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati wi
 You cook your own lunch, which also works for families and mixed groups where not everyone drinks much wine.
 
 - The {{< gyg-link tour="601703" >}}Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from €84, 4.9/5 from 188 reviews) runs for four hours at the same farmhouse estate, with groups of up to 15. You make three pasta shapes, taste wine and olive oil, visit the vineyard and cellar, and eat what you made for lunch. Read our [breakdown of the masterclass](/tours/pasta-masterclass-wine-tour-vineyard/).
-- The {{< gyg-link tour="415496" >}}Pasta Making, Premium Wine Tasting and Roman Wine Cave class{{< /gyg-link >}} (from €35, 4.9/5 from 1,183 reviews) is shorter at two and a half hours and takes place in town, in a historic cellar, with two wines and a homemade meal. The listing mentions 100 steps without a lift.
+- The {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from €53, 4.9/5 from 1,200+ reviews) is shorter at two and a half hours and takes place in town, in a historic cellar, with two wines and a homemade meal. The listing mentions 100 steps without a lift.
 
 Our [pasta-and-wine page](/frascati-pasta-and-wine/) compares the two classes side by side.
 
@@ -162,12 +162,12 @@ There are fewer options. Merumalia and Tenuta di Pietra Porzia both offer dinner
 
 ## What it costs
 
-At the 13 October 2026 check, the GetYourGuide experiences on this page started at €35 for the town cooking class, €84 for the farmhouse lunch tour and the pasta masterclass, and €139 for the private-driver tasting, all per person. The Viator town-and-winery tour started at €90 per person at the 23 October 2026 check. Prices change with the date and the option you pick, so check the total for your party before paying. Our [full cost guide](/guides/frascati-wine-tour-cost/) covers taxis, bottles and group-size pricing.
+At the 13 October 2026 check, the GetYourGuide experiences on this page started at €84 for the farmhouse lunch tour and the pasta masterclass and €139 for the private-driver tasting, all per person; the town cooking class started at €53 when we rechecked it on 3 December 2026. The Viator town-and-winery tour started at €90 per person at the 23 October 2026 check. Prices change with the date and the option you pick, so check the total for your party before paying. Our [full cost guide](/guides/frascati-wine-tour-cost/) covers taxis, bottles and group-size pricing.
 
 | Experience | Cost |
 |---|---|
 | Porchetta roll and house wine | The cheapest way to do it; you pay the bar as you go |
-| Town cooking class with two wines and a meal | From €35 per person |
+| Town cooking class with two wines and a meal | From €53 per person |
 | Small-group tour with lunch | From €84 per person |
 | Pasta masterclass with wine and lunch | From €84 per person |
 | Winery restaurant meal (Epos) | Check the restaurant's menu |

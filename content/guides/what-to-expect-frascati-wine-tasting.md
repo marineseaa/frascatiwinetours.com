@@ -96,7 +96,7 @@ You are free to take small tastes and to leave wine unfinished. Tell the host if
 
 ### How much will I actually drink?
 
-Less at the winery than you might think, and more over lunch. A winery tasting is usually three modest pours over half an hour or so, after an hour or more of walking and talking, and some reviewers mention fewer pours than they expected. On combination tours there is often wine in town and house wine at lunch. If you are expecting six wines at the winery, you will be disappointed: three is normal. The {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}} (from €35, 4.9/5 from 1,183 reviews) pours two wines with the meal you cook.
+Less at the winery than you might think, and more over lunch. A winery tasting is usually three modest pours over half an hour or so, after an hour or more of walking and talking, and some reviewers mention fewer pours than they expected. On combination tours there is often wine in town and house wine at lunch. If you are expecting six wines at the winery, you will be disappointed: three is normal. The {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from €53, 4.9/5 from 1,200+ reviews) pours two wines with the meal you cook.
 
 ## Who leads the tour?
 

@@ -78,7 +78,7 @@ The best of it is very good, but [the name suffered for decades](/guides/frascat
 | Format | Length | What you get | Price | Best for | Our pick |
 |---|---|---|---|---|---|
 | **Small-group half day with lunch** | About 4 hours from the station | Town walk, farmhouse vineyard and cellar, three wines, lunch | From €84 | First-timers, couples, solo travellers | {{< gyg-link tour="410821" >}}Farmhouse lunch tour, €84, 4.9/5 (535){{< /gyg-link >}} |
-| **Cooking class and wine** | 2.5–4 hours | Pasta class, tasting and the meal you cook | From €35 | Food lovers, families | {{< gyg-link tour="415496" >}}Pasta Making, Premium Wine Tasting, Roman Wine Cave, €35, 4.9/5 (1,183){{< /gyg-link >}} |
+| **Cooking class and wine** | 2.5–4 hours | Pasta class, tasting and the meal you cook | From €53 | Food lovers, families | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar, €53, 4.9/5 (1,200+){{< /gyg-link >}} |
 | **E-bike and tasting** | About 6 hours from Rome | Train tickets, bike ride through the vineyards, tasting, no lunch | From €183 | Active travellers | {{< viator-link tour="133210P18" >}}Frascati Vineyard Bike Tour with Train Tickets, €183, 5.0/5 (10, Viator){{< /viator-link >}} |
 | **Private with pickup in Rome** | About 3 hours | Driver from Rome, vineyard and cellar, tasting with snacks | From €139 | Groups, limited mobility, special occasions | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver, €139, 4.8/5 (67){{< /gyg-link >}} |
 
@@ -138,7 +138,7 @@ Meeting points, ticket advice and what each tour expects of you on arrival are i
 | Option | From |
 |---|---|
 | Do it yourself: train, porchetta and a fraschetta | A regional train fare plus lunch |
-| Town cooking class with two wines, the {{< gyg-link tour="415496" >}}pasta-and-wine-cave class{{< /gyg-link >}} | €35 |
+| Town cooking class with two wines, the {{< gyg-link tour="415496" >}}pasta-and-wine-cave class{{< /gyg-link >}} | €53 |
 | Small-group half day with lunch, the {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} | €84 |
 | Vineyard cooking class with lunch, the {{< gyg-link tour="601703" >}}pasta masterclass{{< /gyg-link >}} | €84 |
 | Private tasting with pickup in Rome, the {{< gyg-link tour="848244" >}}private driver tour{{< /gyg-link >}} | €139 |

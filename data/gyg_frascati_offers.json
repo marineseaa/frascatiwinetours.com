@@ -316,18 +316,18 @@
   },
   {
     "id": 415496,
-    "title": "Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave",
+    "title": "4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar",
     "url": "https://www.getyourguide.com/rome-l33/frascati-homemade-italian-cooking-class-wine-tasting-t415496/",
-    "startingPrice": 34.8,
+    "startingPrice": 53.11,
     "currency": "EUR",
     "priceCategory": "per person",
-    "rating": 4.927791771620487,
-    "reviewCount": 1191,
+    "rating": 4.9,
+    "reviewCount": 1208,
     "images": [
       "/images/gyg/415496.webp"
     ],
     "freeCancellation": true,
-    "sourceChecked": "2026-10-13",
+    "sourceChecked": "2026-12-03",
     "badges": [],
     "galleryImages": [
       {
@@ -343,7 +343,7 @@
         "alt": "Pasta and wine experience in a Frascati cellar"
       }
     ],
-    "formattedStartingPrice": "€35",
+    "formattedStartingPrice": "€53",
     "duration": "2.5 hours",
     "supplier": "From the verified GetYourGuide listing",
     "abstract": "A Frascati town-based pasta class with two family-produced wines, a wine cave visit and a homemade meal. The approach includes 100 steps.",
@@ -363,6 +363,6 @@
       "The listing states that the route climbs 100 steps with no lift."
     ],
     "sampleReviews": [],
-    "ratingChecked": "2026-11-18"
+    "ratingChecked": "2026-12-03"
   }
 ]

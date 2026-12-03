@@ -106,7 +106,7 @@ For more estates, see our guide to [vineyards and wineries near Rome](/guides/vi
 
 Choose December if you want the market and lights as well as a tasting, don't mind a busy town centre on popular dates, and can plan around short days.
 
-Watch out for 8 December (Immaculate Conception), 25 December (Christmas), 26 December (St Stephen's Day), 31 December and 1 January. A winery listed on a booking site may still close on these days. Confirm the operating date and your return trains.
+Watch out for 8 December (Immaculate Conception), 25 December (Christmas), 26 December (St Stephen's Day), 31 December and 1 January. A winery listed on a booking site may still close on these days. Confirm the operating date and your return trains. Our Christmas guide sets out [what to expect in Frascati on 25 and 26 December](/guides/frascati-christmas/#christmas-opening-hours-24-25-26-and-31-december).
 
 ### January: a quieter, winery-first trip
 
@@ -262,7 +262,7 @@ An independent trip works well for a lunch in town and some sightseeing. If you 
 
 ## Winter wine tour versus wine tasting in Rome
 
-A tasting in Rome is easier if you are short on time, the weather is bad or you want an evening activity with no travel. A Frascati winery visit shows you where the wine comes from and how it is made, even with bare vines. In Rome, the {{< gyg-link tour="776900" >}}Rome: Fine Wine Tasting & Food Pairing with Dinner Option{{< /gyg-link >}} (from about €49, 4.9/5 from 70+ reviews) takes about 1.5 hours, and the {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}} (from about €49, 4.9/5 from 1,200+ reviews) is a pasta class in a wine cave in Frascati town itself, with about 100 steps on the approach.
+A tasting in Rome is easier if you are short on time, the weather is bad or you want an evening activity with no travel. A Frascati winery visit shows you where the wine comes from and how it is made, even with bare vines. In Rome, the {{< gyg-link tour="776900" >}}Rome: Fine Wine Tasting & Food Pairing with Dinner Option{{< /gyg-link >}} (from about €49, 4.9/5 from 70+ reviews) takes about 1.5 hours, and the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from about €53, 4.9/5 from 1,200+ reviews) is a pasta class in a wine cave in Frascati town itself, with about 100 steps on the approach.
 
 | Factor | Frascati winery visit | Wine tasting in central Rome |
 |---|---|---|

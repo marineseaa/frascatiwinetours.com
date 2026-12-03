@@ -28,7 +28,7 @@ That rhythm is a good fit for couples, friends and solo travellers who enjoy a s
 
 ## Compare the complete day, not just the starting price
 
-At our 13 October 2026 check, the farmhouse outing and farmhouse pasta class each started at €84 per person. The tasting with a private driver started at €139. The lower-priced town pasta-and-wine-cave experience started at €35, but it is a different product with a different setting and approach. Starting prices belong to the linked listing; select your party and date to check the option you actually intend to book. For the extras and booking terms, see [what Frascati wine tours cost](/guides/frascati-wine-tour-cost/).
+At our 13 October 2026 check, the farmhouse outing and farmhouse pasta class each started at €84 per person. The tasting with a private driver started at €139. The lower-priced town pasta-and-wine-cave experience started at €53 at our 3 December 2026 recheck, but it is a different product with a different setting and approach. Starting prices belong to the linked listing; select your party and date to check the option you actually intend to book. For the extras and booking terms, see [what Frascati wine tours cost](/guides/frascati-wine-tour-cost/).
 
 A fair comparison includes the meal, travel and the part of the experience you value most. A private driver removes a planning task. A cooking class adds participation. A town walk adds local context. Snacks with a wine tasting do not replace a full lunch for every visitor. Our [guide to choosing a Frascati tour](/guides/choose-frascati-wine-tour/) starts with these distinctions so you can compare useful differences instead of collecting similar-sounding titles.
 

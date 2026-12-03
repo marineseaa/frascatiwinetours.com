@@ -12,7 +12,7 @@ weight: 60
 ogImage: /images/frascati-wine-tour-cost-hook.webp
 ---
 
-A Frascati wine day can cost a few euros or well over €100 per person, and the difference comes down to what is included. At our 13 October 2026 check, a town cooking class with two wines started at €35, the small-group farmhouse tour with lunch at €84 and a private tasting with a driver from Rome at €139, all per person. The train from Rome costs a couple of euros each way and is usually extra. Taxis from the station and your group size make more difference to the final total than the wine does.
+A Frascati wine day can cost a few euros or well over €100 per person, and the difference comes down to what is included. At our 13 October 2026 check, the small-group farmhouse tour with lunch started at €84 and a private tasting with a driver from Rome at €139, all per person; a town cooking class with two wines started at €53 when we rechecked it on 3 December 2026. The train from Rome costs a couple of euros each way and is usually extra. Taxis from the station and your group size make more difference to the final total than the wine does.
 <!--more-->
 
 ## How much does a Frascati wine tasting cost?
@@ -23,7 +23,7 @@ Here is what each format includes, with the starting price on the listing we wou
 |---|---|---|---|---|
 | **Fraschetta or enoteca, walk-in** | A few euros a glass or carafe | House wine; food ordered separately | As long as you like | No booking needed |
 | **Cellar tasting, booked direct** | Set by each estate | Usually three wines, sometimes bread and olive oil | About 1 to 2 hours | Book with the estate |
-| **Town cooking class with wine** | €35 | Pasta class, a full meal, two wines and a wine-cave visit | 2.5 hours | {{< gyg-link tour="415496" >}}Pasta Making, Premium Wine Tasting and Roman Wine Cave{{< /gyg-link >}} (4.9/5, 1,183 reviews) |
+| **Town cooking class with wine** | €53 | Pasta class, a full meal, two wines and a wine-cave visit | 2.5 hours | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (4.9/5, 1,200+ reviews) |
 | **Small-group tour with lunch** | €84 | Town walk, farmhouse cellar visit, three wines, olive oil, sit-down lunch | 4 hours | {{< gyg-link tour="410821" >}}Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} (4.9/5, 535 reviews) |
 | **Farmhouse pasta class with wine** | €84 | Three pasta shapes, wine and olive oil tasting, lunch | 4 hours | {{< gyg-link tour="601703" >}}Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (4.9/5, 188 reviews) |
 | **Longer small-group day with lunch** | €90 | Town, family winery and lunch, groups of up to 10 | About 5 hours | {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati with Lunch{{< /viator-link >}} (4.7/5, 175 reviews on Viator) |
@@ -38,7 +38,7 @@ For a side-by-side look at the itineraries behind these prices, see [which Frasc
 
 **The fraschetta day.** Take the regional train from Termini, walk up into town and buy a porchetta roll. Then sit down in a traditional *fraschetta* with a quarter-litre of house wine. A couple can do the whole day, train included, for less than one ticket on a tour. You drink jug wine without a guide, and you won't see a winery.
 
-**The cheapest guided tasting.** The town cooking class costs €35 and gives you a meal, two wines and a visit to a wine cave in town, with no taxi needed. Some estates also sell a basic three-glass tasting without food; prices are set by each estate, so ask when you book, and plan on the train plus a taxi.
+**The cheapest guided tasting.** The town cooking class starts at €53 and gives you a meal, two wines and a visit to a wine cave in town, with no taxi needed. Some estates also sell a basic three-glass tasting without food; prices are set by each estate, so ask when you book, and plan on the train plus a taxi.
 
 **Best value with lunch.** The farmhouse lunch tour at €84 includes the town walk, the cellar visit, three wines and lunch. Over four hours that works out at about €21 an hour, with the meal included. The Viator day at €90 runs about five hours with a smaller group.
 
@@ -187,11 +187,11 @@ Before you pay, check these:
 
 ### How much does a wine tasting in Frascati cost?
 
-At the 13 October 2026 check, guided options on GetYourGuide started at €35 per person for a town cooking class with two wines, €84 for the farmhouse tour with lunch and €139 for a private tasting with a driver from Rome. A glass of house wine at a fraschetta costs a few euros. Prices change with the date and group size, so check the live price before booking.
+At the 13 October 2026 check, guided options on GetYourGuide started at €84 per person for the farmhouse tour with lunch and €139 for a private tasting with a driver from Rome; a town cooking class with two wines started at €53 on 3 December 2026. A glass of house wine at a fraschetta costs a few euros. Prices change with the date and group size, so check the live price before booking.
 
 ### What is the cheapest way to do a Frascati wine tour?
 
-Take the regional train from Rome, which costs a couple of euros each way, and have porchetta and house wine at a fraschetta in town. For a guided option on a budget, the €35 town cooking class includes a meal and two wines.
+Take the regional train from Rome, which costs a couple of euros each way, and have porchetta and house wine at a fraschetta in town. For a guided option on a budget, the €53 town cooking class includes a meal and two wines.
 
 ### Is the train ticket included in Frascati wine tours?
 

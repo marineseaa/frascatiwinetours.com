@@ -135,7 +135,7 @@ Castel Gandolfo, Ariccia, Marino, Albano and the other Castelli Romani towns put
 |---|---|---|---|
 | Guided town walk, cellar and tasting with a farmhouse lunch | First-timers who want history and wine without planning every stop, and couples or groups wanting a slow day | Meeting point, meal size, dietary alternatives, indoor time, language, holiday service | {{< gyg-link tour="410821" >}}From Rome: Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} (from €84, 4.9/5 from 500+ reviews) |
 | Vineyard estate visit with a pasta class | Wine lovers interested in how the wine is made, and anyone who prefers a hands-on activity | Station transfer, indoor backup, winter vineyard conditions, participant ages | {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from €84, 4.9/5 from 180+ reviews) |
-| Pasta class with wine in a town cellar | Rainy-day visits close to the market | The indoor setting, the 100 steps on the approach, wine versus cooking emphasis, duration | {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}} (from €35, 4.9/5 from 1,100+ reviews) |
+| Pasta class with wine in a town cellar | Rainy-day visits close to the market | The indoor setting, the 100 steps on the approach, wine versus cooking emphasis, duration | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from €53, 4.9/5 from 1,200+ reviews) |
 | Private driver and winery | Small groups who want door-to-door transport | Pickup address in Rome, total group price, waiting time and return trip | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} (from €139, 4.8/5 from 60+ reviews) |
 
 **The most common booking mistake** is reading "Frascati wine tour from Rome" and assuming a Rome pickup is included. Some experiences expect you to take the train yourself and meet the guide in Frascati: the {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} meets outside Frascati station, and the train is not included. Others, such as the {{< gyg-link tour="848244" >}}private-driver tasting{{< /gyg-link >}}, collect you in Rome. Check the meeting point and whether your train fare is included before you pay. Our guide to [choosing a Frascati wine tour](/guides/choose-frascati-wine-tour/) compares them in more detail.
@@ -216,17 +216,55 @@ It is possible on some dates, but hard to do on the spur of the moment. The town
 
 ## Christmas opening hours: 24, 25, 26 and 31 December
 
-**The Christmas Village's date range does not mean every chalet, winery, restaurant or activity opens its usual hours on these days.** Italy's public holidays include 25 December (Christmas Day), 26 December (Santo Stefano, St Stephen's Day), 1 January (New Year's Day) and 6 January (Epiphany). 8 December (Immaculate Conception) is also a public holiday and a busy day for festive outings. Holiday hours for 2026 are not yet published, so check before you go.
+**The Christmas Village's date range does not mean every chalet, winery, restaurant or activity opens its usual hours on these days.** Italy's public holidays include 25 December (Christmas Day), 26 December (Santo Stefano, St Stephen's Day), 1 January (New Year's Day) and 6 January (Epiphany). 8 December (Immaculate Conception) is also a public holiday and a busy day for festive outings. As of 3 December 2026, neither the market organisers nor Trenitalia had published separate hours or a holiday timetable for Christmas week, so check before you go.
 
-How to plan around them:
+### Christmas Day and Santo Stefano: what to expect
+
+In 2026, Christmas Day falls on a Friday and Santo Stefano (26 December, Boxing Day for British visitors) on a Saturday. Both are public holidays in Italy, so a restaurant's or a train's usual Friday or Saturday schedule doesn't tell you much about either day.
+
+| Question | Friday 25 December | Saturday 26 December |
+|---|---|---|
+| Christmas Village | Inside the 21 November to 10 January season; no stall-by-stall programme for the day | The same |
+| Ice rink | Holiday hours in the organiser's listing: 10am–1pm and 2:30pm–12:30am | The same holiday hours |
+| Cafés and restaurants | Many serve a booked Christmas lunch or close; Belvedere on Piazza Roma is closed | More places trade, but book lunch all the same |
+| Wine tours | No departures confirmed for the tours on this site | Check the booking calendar for the date |
+| Trains from Rome | Search your exact date in both directions | The same |
+| A day that works | Booked lunch, then a short walk and the lights | Town walk, market and an easy lunch |
+
+The market's season covers both days, but the organiser's listing gives only the general 9am to 10pm window, and a chalet owner can choose not to trade on Christmas Day. For the ice rink, the same listing gives weekday hours of 3pm to midnight and weekend and holiday hours of 10am to 1pm and 2:30pm to 12:30am, so the holiday times are the ones that apply on 25 and 26 December. If skating is the main plan for your children, call the Comune di Frascati on +39 06 9418 4272 before you set off.
+
+### Eating out on 25 and 26 December
+
+Christmas lunch in Italy is a long, booked family meal. Restaurants that open on 25 December often serve a fixed *menù di Natale* at lunchtime and may close in the evening, so don't count on walking in anywhere. Belvedere, the café and gelato bar at Piazza Roma 1, [says it is open every day of the year except 25 December](https://www.bfrascati.it/), with Sunday and holiday hours of 8am to 9pm. So it is one coffee stop you can count on for 26 December.
+
+When you book a Christmas lunch, ask:
+
+- whether they serve lunch on 25 (or 26) December 2026, and if it is a set menu
+- the price per adult and per child, and which drinks are included
+- the start time and how long the meal usually lasts
+- whether they can cater for vegetarian, gluten-free or allergy needs
+- whether the deposit is refundable, and by when
+- whether you can walk there from Frascati station, since taxis can be scarce on a holiday
+
+A short message in Italian helps: *Buongiorno, sarete aperti a pranzo il 25 dicembre 2026? Avete un menù fisso di Natale? Potreste inviarmi il prezzo, gli orari e le condizioni di prenotazione? Grazie.* (Will you be open for lunch on 25 December 2026? Do you have a set Christmas menu? Could you send me the price, times and booking terms?)
+
+### Trains, drivers and wine tours over the holidays
+
+Search Roma Termini to Frascati on Trenitalia for your exact date, then search the return, and save a screenshot of both. The direct line runs on ordinary days, but the 25 and 26 December service can differ from a normal weekend. If you hire a driver instead, agree the return time and any waiting before you leave Rome.
+
+**Don't build Christmas Day around a winery tour you can't see in a calendar.** Open the tour's booking calendar for your date: if the date is not offered, the tour is not running. If the tasting is the reason for your trip, 23 or 24 December or 27 to 29 December are easier to plan, as long as the calendar shows them. Our guide to [wine tasting near Rome in December](/guides/wine-tasting-near-rome-december/) compares the winter options.
+
+### If the shops are shut
+
+Frascati still makes a pleasant walk. Start on the Viale Vittorio Veneto promenade for the market and the view towards Rome, then walk up to Piazza San Pietro and the cathedral. Villa Aldobrandini is best seen from the street and the square below: the gardens open on limited days, so don't plan on going in over the holidays. In late December the sun sets at about 4:40pm, so take the viewpoints in daylight and save the lights for the end of the afternoon. For Christmas Mass, look for the parish's own 2026 notice, because Christmas services don't follow the Sunday times.
+
+### The rest of the holiday season
 
 - **24 December:** good for a daytime stroll if the places you want are open; confirm earlier closing times.
-- **25 December:** don't build the day around an unconfirmed winery tour. Book any special lunch well ahead and check the train service.
-- **26 December:** a popular family outing day; check restaurant and activity hours yourself.
 - **31 December:** confirm the market's closing time and your transport home; late-evening trains may not follow the usual schedule.
 - **1 and 6 January:** recheck holiday hours, even though the Christmas Village season runs into January.
 
-**If your dates are flexible,** an ordinary early or mid-December weekend is much easier to plan than Christmas Day itself.
+If your dates are flexible, an ordinary early or mid-December weekend is much easier to plan than Christmas Day itself.
 
 ## December weather: what to wear and what to expect
 
@@ -327,11 +365,15 @@ For a short festive outing, it suits families well. The carousel, snacks, market
 
 ### Is there ice skating in Frascati at Christmas 2026?
 
-The Christmas Village's published programme lists ice-rink hours, but check ticket prices, weather closures and age rules with the organiser on the day.
+Yes, the Christmas Village has an ice rink. The organiser's listing gives weekday hours of 3pm to midnight and weekend and holiday hours of 10am to 1pm and 2:30pm to 12:30am, which covers 25 and 26 December. Check ticket prices, weather closures and age rules with the organiser on the day.
 
 ### Is Frascati open on Christmas Day?
 
-The market season covers Christmas, but that does not tell you the Christmas Day hours of every stall, café or winery. Confirm the places you need and check the public-holiday train timetable.
+The town and the Christmas Village season are open to visitors on 25 December, but not every stall, café or winery trades. Book lunch before you travel, expect a set Christmas menu, and search your exact date on Trenitalia in both directions. Belvedere on Piazza Roma, for example, opens on every holiday except Christmas Day. The table in our [Christmas opening hours section](#christmas-opening-hours-24-25-26-and-31-december) sets 25 and 26 December side by side.
+
+### Is Frascati a good idea on Boxing Day (26 December)?
+
+It is the easier of the two holidays for a casual visit, because more cafés trade than on Christmas Day. Santo Stefano is still a public holiday in Italy, so book lunch, check the trains for the date and don't expect a shopping day in the British Boxing Day sense.
 
 ### Is the Frascati Christmas market open after New Year?
 

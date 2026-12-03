@@ -146,7 +146,7 @@ A shorter tasting leaves more of the day for the town, and that listing describe
 
 ### Pasta classes for a rainy December day
 
-On a wet day, a cooking class keeps you indoors for most of the time. Minardi's farmhouse class, the {{< gyg-link tour="601703" >}}pasta masterclass and vineyard wine tour{{< /gyg-link >}}, adds pasta-making to the cellar visit and lunch over about four hours, with the station transfer. In town, the {{< gyg-link tour="415496" >}}Rome: Pasta Making - Premium Wine Tasting, Roman Wine Cave{{< /gyg-link >}} (from €35 per person, 4.9/5 from 1,200+ reviews on GetYourGuide) meets outside Frascati station and runs for about 2.5 hours in a town cellar, so it fits a short day.
+On a wet day, a cooking class keeps you indoors for most of the time. Minardi's farmhouse class, the {{< gyg-link tour="601703" >}}pasta masterclass and vineyard wine tour{{< /gyg-link >}}, adds pasta-making to the cellar visit and lunch over about four hours, with the station transfer. In town, the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from €53 per person, 4.9/5 from 1,200+ reviews on GetYourGuide) meets outside Frascati station and runs for about 2.5 hours in a town cellar, so it fits a short day.
 
 ### What about a December vineyard tour?
 
@@ -265,7 +265,7 @@ The kind of day you choose changes the cost more than the month does. The rows b
 | Christmas outing on your own | Return regional train, lunch or snacks, optional shopping or skating | The lowest commitment; you choose the meal and the pace. |
 | Guided tasting and lunch | Regional train plus the tour, for example the {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} from €84 per person | The food and local transfers included, not only the headline price. |
 | Short winery tasting | Train, tasting fee and transport to the estate | A cheaper tasting can cost more once you add a taxi. |
-| Cooking class with wine | Train and the class fee, for example the {{< gyg-link tour="415496" >}}pasta class in a Roman wine cave{{< /gyg-link >}} from €35 per person | How substantial the meal and the tasting are. |
+| Cooking class with wine | Train and the class fee, for example the {{< gyg-link tour="415496" >}}pasta class in a Roman wine cave{{< /gyg-link >}} from €53 per person | How substantial the meal and the tasting are. |
 | Private driver and wine tour | Car and driver, tasting and food, for example the {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} from €139 per person (4.8/5 from 60+ reviews on GetYourGuide) | Worth it if your group wants several rural stops or has mobility needs. |
 
 On their own websites, Minardi gives €74 per adult for its traditional tour of about four hours, and Old Frascati gives €75 per adult (16 and over) for its classic half day; both prices were checked in November 2026 and can change. Neither includes the regional train from Rome. Check each listing for children's prices, cancellation rules, inclusions and availability.
