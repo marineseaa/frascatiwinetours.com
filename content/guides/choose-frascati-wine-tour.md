@@ -172,7 +172,7 @@ A listing's starting price may not apply to your time slot, because dates, parti
 
 - **When to book:** one to two weeks ahead for spring weekends and the harvest season (September and October); a few days ahead in winter. Direct winery bookings can need several days' notice.
 - **Cancellation:** the tours above usually offer free cancellation up to 24 hours before; check your listing. Direct winery bookings can be stricter.
-- **Weekends:** on Saturdays the Classic Half-Day tour meets at Tor Vergata station. If you want to see Villa Aldobrandini's gardens, check their current opening days with the Frascati tourist office first.
+- **Weekends:** on Saturdays the Classic Half-Day tour meets at Tor Vergata station. Villa Aldobrandini's gardens are currently closed to visitors; ask the Frascati tourist office if they have reopened.
 - **Minimum numbers:** small tours and cooking classes can be cancelled if not enough people book, so keep a back-up plan.
 - **Access and food:** ask about the actual surfaces, steps and facilities rather than whether the experience is "easy", and get a clear answer about the planned meal for any dietary need.
 - **Celebrations:** ask whether your party will share the tasting with other visitors.
@@ -200,7 +200,7 @@ Usually three, often a Frascati Superiore DOCG, a red and the sweet Cannellino. 
 It suits groups, travellers with limited mobility, and anyone who wants door-to-door transport. For couples on a budget, a small-group tour with lunch costs less per person and still includes the winery visit.
 
 ### Can I do a Frascati wine tour on a Saturday or Sunday?
-Yes. The Classic Half-Day tour meets at Tor Vergata station on Saturdays, so check the meeting point for your date. If you want to see Villa Aldobrandini's gardens, check their opening days with the tourist office.
+Yes. The Classic Half-Day tour meets at Tor Vergata station on Saturdays, so check the meeting point for your date. Villa Aldobrandini's gardens are currently closed to visitors.
 
 ### Is Frascati or Tuscany better for a wine day trip from Rome?
 Frascati if you want a relaxed half-day: it is about 30 minutes by train. A Tuscany trip from Rome, such as Montepulciano, is roughly a 12-hour day with long coach transfers, and suits you better if you are specifically after Tuscan reds. To weigh the two, [compare Frascati with Tuscany](/guides/wine-tasting-italy-from-rome/) and Orvieto in our day-trip guide.

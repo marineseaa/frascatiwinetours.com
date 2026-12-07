@@ -112,7 +112,7 @@ Watch out for 8 December (Immaculate Conception), 25 December (Christmas), 26 De
 
 January is usually the coldest month, and the vines are dormant. A tasting and a long lunch still make a good break from Rome's museums. The holidays run into early January, and 6 January (Epiphany) is another public holiday in Italy.
 
-Choose January if you care more about a hosted tasting and conversation than vineyard photos, and have a flexible day in Rome.
+Choose January if you care more about a hosted tasting and conversation than vineyard photos, and have a flexible day in Rome. Our guide to [Frascati in January](/guides/frascati-in-january/) covers the month in detail, with two day plans.
 
 Watch out for reduced schedules, fewer private departures, restaurant closures, and wineries that open only by appointment.
 
@@ -379,6 +379,7 @@ Warm layers, a weatherproof coat and comfortable shoes with grip. A cellar can b
 ## Related reading
 
 - [Frascati at Christmas 2026](/guides/frascati-christmas/)
+- [Frascati in January](/guides/frascati-in-january/)
 - [Best time to visit Frascati](/guides/best-time-to-visit-frascati/)
 - [Frascati wine tasting with lunch](/guides/frascati-wine-tasting-with-lunch/)
 - [All Frascati wine tour and transport guides](/guides/)

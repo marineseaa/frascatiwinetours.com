@@ -127,7 +127,7 @@ Meeting points, ticket advice and what each tour expects of you on arrival are i
 
 | Day | What changes |
 |---|---|
-| **Monday–Friday** | Tours meet off a morning train at Frascati station. Villa Aldobrandini's gardens open on limited days, so check before you go if they matter to you. |
+| **Monday–Friday** | Tours meet off a morning train at Frascati station. Villa Aldobrandini's gardens are currently closed to visitors; ask the tourist office if they matter to you. |
 | **Saturday** | Some tours meet at **Tor Vergata station** instead, including the {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati with Lunch{{< /viator-link >}} (from €90, 4.7/5 from 175 reviews on Viator) and the {{< gyg-link tour="601703" >}}farmhouse pasta class{{< /gyg-link >}}. Read your booking confirmation carefully; a wrong station is the usual way people miss the start. |
 | **Sunday** | Tours still run, but many shops close and the train service can be thinner, so check the return times before you set out. Porchetta stands usually stay open. |
 
@@ -170,7 +170,7 @@ Search for Frascati wine tours and you will find dozens of listings across GetYo
 | **Summer (July–August)** | Hot middays; some places close in August |
 | **Winter** | Bare vines, but cosy cellars and fewer visitors |
 
-Our guide to the [best time to visit Frascati](/guides/best-time-to-visit-frascati/) compares the months, the harvest and the Sagra dell'Uva weekend, and lets you check your own date. For a December visit, our guide to [Frascati at Christmas](/guides/frascati-christmas/) pairs a winery tour with the Christmas Village. From January to February, see [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/) for indoor tastings and short days.
+Our guide to the [best time to visit Frascati](/guides/best-time-to-visit-frascati/) compares the months, the harvest and the Sagra dell'Uva weekend, and lets you check your own date. For a December visit, our guide to [Frascati at Christmas](/guides/frascati-christmas/) pairs a winery tour with the Christmas Village. From January to February, see [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/) for indoor tastings and short days, or [Frascati in January](/guides/frascati-in-january/) for a month guide.
 
 ## Practical tips
 

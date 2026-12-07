@@ -150,7 +150,7 @@ Which estates welcome visitors: [vineyards and wineries near Rome](/guides/viney
 ### Half day (weekday)
 
 - A mid-morning train from Termini, arriving before about 10:30
-- Climb to Piazza Marconi and ask at the tourist office whether the Villa Aldobrandini gardens are open
+- Climb to Piazza Marconi and see Villa Aldobrandini from outside (its gardens are currently closed to visitors)
 - Wander the old town; buy porchetta at Piazza del Mercato
 - **Fraschetta lunch** with a jug of house wine
 - An afternoon train back
@@ -158,7 +158,7 @@ Which estates welcome visitors: [vineyards and wineries near Rome](/guides/viney
 ### Full day with a winery (weekday)
 
 - An early train from Termini
-- The old town and, if open, Villa Aldobrandini's gardens in the morning
+- The old town and Villa Torlonia park in the morning
 - **Pre-booked cellar visit and tasting**, with a taxi there and back
 - Afternoon in town; a *pupazza* biscuit and a coffee
 - **Fraschetta dinner** in a tufa cellar

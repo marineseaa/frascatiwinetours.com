@@ -74,9 +74,9 @@ Climb the stairs from the station up to Piazza Marconi, the town's front door. I
 
 **The view:** cross to the terrace promenade looking back over the Roman countryside. On clear days you can see the dome of St Peter's on the horizon. Grab a coffee on the square; this is also your best toilet stop.
 
-### Stop 2: Villa Aldobrandini gardens (45–60 min; limited opening days)
+### Stop 2: Villa Aldobrandini from outside (10–15 min; gardens currently closed)
 
-The grand villa above the square was built from 1598 for Cardinal Pietro Aldobrandini, nephew of Pope Clement VIII. The palace is private and still a family home. The gardens open to visitors on limited days only, and the hours are not published. Ask at the tourist office on the square in the morning, before lunch. If you get in, look for the water theatre, with Atlas holding up the world in the central niche.
+The grand villa above the square was built from 1598 for Cardinal Pietro Aldobrandini, nephew of Pope Clement VIII. The palace is private and still a family home. The Castelli Romani visitor guide says [the gardens can't be visited at the moment](https://www.visitcastelliromani.it/guida/villa-aldobrandini/), so plan to see the villa from outside. Ask at the tourist office on the square in case that has changed. If the gardens have reopened, allow 45–60 minutes and look for the water theatre, with Atlas holding up the world in the central niche.
 
 ### Stop 3: Scuderie Aldobrandini – Museo Tuscolano (30–45 min; closed Mondays)
 
@@ -111,7 +111,7 @@ Head back to Piazza Marconi or Villa Torlonia park for the sunset view. Then go 
 | # | Stop | Time | Must-do |
 |---|---|---|---|
 | 1 | Station → Piazza Marconi | 5–10 min | View of Rome from the terrace |
-| 2 | Villa Aldobrandini gardens | 45–60 min | Water theatre (when open) |
+| 2 | Villa Aldobrandini from outside | 10–15 min | The façade above the square |
 | 3 | Scuderie Aldobrandini museum | 30–45 min | Rainy-day option (closed Mon) |
 | 4 | Cathedral & Piazza San Pietro | 20 min | Bonnie Prince Charlie memorial |
 | 5 | Chiesa del Gesù → Piazza San Rocco | 15 min | Pozzo's painted dome |
@@ -123,7 +123,7 @@ Head back to Piazza Marconi or Villa Torlonia park for the sunset view. Then go 
 
 ### At the weekend
 
-If Villa Aldobrandini's gardens are closed on your day, swap Stop 2 for Villa Torlonia park and its Teatro delle Acque, a Baroque water theatre that survived the 1943 bombing. The park is a free public garden with a gentle loop path.
+While Villa Aldobrandini's gardens are closed, add Villa Torlonia park and its Teatro delle Acque, a Baroque water theatre that survived the 1943 bombing. The park is a free public garden with a gentle loop path.
 
 ### Add Tusculum (mainly Sundays)
 
@@ -185,7 +185,7 @@ When you walk the old town, much of what you see was rebuilt after the war.
 
 ## Practical tips
 
-- **Go Tuesday to Friday** for the museum and your best chance at Villa Aldobrandini's gardens.
+- **Go Tuesday to Friday** for the museum, and check its hours first: the regional visitor guide lists afternoons only from Tuesday to Thursday.
 - **Wear comfortable, grippy shoes**: stairs, slopes and cobbles.
 - **Bring a layer** for cellar dinners; tufa grottoes stay cool all year.
 - **Carry some cash** for small shops and fraschette.
@@ -211,11 +211,11 @@ Yes. Estates just outside Frascati, about 30 minutes from Rome by train plus a s
 
 ### How long does it take to walk around Frascati?
 
-The old town can be seen in 2–3 hours. Allow 4 hours or more with a long lunch, a cellar dinner, or a visit to Villa Aldobrandini's gardens.
+The old town can be seen in 2–3 hours. Allow 4 hours or more with a long lunch, a cellar dinner, or time in Villa Torlonia park.
 
 ### Is Villa Aldobrandini open to visitors?
 
-The gardens open on limited days, and the palace is private. Hours are not published, so ask at the tourist office on Piazza Marconi.
+Not at the moment. The palace is private, and the Castelli Romani visitor guide says the gardens can't currently be visited. Ask at the tourist office on Piazza Marconi in case that has changed.
 
 ### What is a fraschetta?
 

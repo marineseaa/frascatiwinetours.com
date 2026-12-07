@@ -50,7 +50,7 @@ The {{< viator-link tour="111408P1" >}}Classic Half-Day Wine Tour in Frascati wi
 
 **Suits:** travellers who want time in the town as well as at the winery. Viator review totals can include Tripadvisor reviews, so they are not directly comparable with GetYourGuide counts.
 
-> **Tip:** Villa Aldobrandini's gardens above the main square have limited opening days; our [Frascati town wine walk](/guides/frascati-cellars-town-wine-walk/) suggests a swap for when they are closed. If your tour includes a town walk and the gardens matter to you, check the current opening days with the Frascati tourist office before choosing a date.
+> **Tip:** Villa Aldobrandini's gardens above the main square are currently closed to visitors; our [Frascati town wine walk](/guides/frascati-cellars-town-wine-walk/) suggests a park to visit instead. If the gardens matter to you, ask the Frascati tourist office whether they have reopened.
 
 ### 3. Merumalia: organic wines near Frascati
 

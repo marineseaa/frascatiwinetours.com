@@ -256,13 +256,13 @@ Search Roma Termini to Frascati on Trenitalia for your exact date, then search t
 
 ### If the shops are shut
 
-Frascati still makes a pleasant walk. Start on the Viale Vittorio Veneto promenade for the market and the view towards Rome, then walk up to Piazza San Pietro and the cathedral. Villa Aldobrandini is best seen from the street and the square below: the gardens open on limited days, so don't plan on going in over the holidays. In late December the sun sets at about 4:40pm, so take the viewpoints in daylight and save the lights for the end of the afternoon. For Christmas Mass, look for the parish's own 2026 notice, because Christmas services don't follow the Sunday times.
+Frascati still makes a pleasant walk. Start on the Viale Vittorio Veneto promenade for the market and the view towards Rome, then walk up to Piazza San Pietro and the cathedral. Villa Aldobrandini is best seen from the street and the square below: the gardens are currently closed to visitors, so don't plan on going in over the holidays. In late December the sun sets at about 4:40pm, so take the viewpoints in daylight and save the lights for the end of the afternoon. For Christmas Mass, look for the parish's own 2026 notice, because Christmas services don't follow the Sunday times.
 
 ### The rest of the holiday season
 
 - **24 December:** good for a daytime stroll if the places you want are open; confirm earlier closing times.
 - **31 December:** confirm the market's closing time and your transport home; late-evening trains may not follow the usual schedule.
-- **1 and 6 January:** recheck holiday hours, even though the Christmas Village season runs into January.
+- **1 and 6 January:** recheck holiday hours, even though the Christmas Village season runs into January. See [Frascati in January](/guides/frascati-in-january/) for both days.
 
 If your dates are flexible, an ordinary early or mid-December weekend is much easier to plan than Christmas Day itself.
 
