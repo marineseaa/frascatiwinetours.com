@@ -120,7 +120,7 @@ Watch out for reduced schedules, fewer private departures, restaurant closures, 
 
 February is still winter, but the days are getting longer. A pasta class or a wine-and-lunch tour makes a good shared meal, including around Valentine's Day.
 
-Choose February if you are celebrating, want a food-led day out, or know Rome already and want something different.
+Choose February if you are celebrating, want a food-led day out, or know Rome already and want something different. Our [Frascati in February](/guides/frascati-in-february/) guide has the weather, Valentine's Day and Carnival.
 
 Watch out for cold, rain and strong wind on exposed terraces; the vineyards won't look like late-summer photos.
 
@@ -380,6 +380,7 @@ Warm layers, a weatherproof coat and comfortable shoes with grip. A cellar can b
 
 - [Frascati at Christmas 2026](/guides/frascati-christmas/)
 - [Frascati in January](/guides/frascati-in-january/)
+- [Frascati in February](/guides/frascati-in-february/)
 - [Best time to visit Frascati](/guides/best-time-to-visit-frascati/)
 - [Frascati wine tasting with lunch](/guides/frascati-wine-tasting-with-lunch/)
 - [All Frascati wine tour and transport guides](/guides/)

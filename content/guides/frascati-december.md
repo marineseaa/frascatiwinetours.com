@@ -382,7 +382,7 @@ Not always. Three to four hours covers the centre and the Christmas market. A wi
 
 ### Should I choose December, January or spring?
 
-December suits you if you want the festive atmosphere; [January](/guides/frascati-in-january/) suits a quieter, tasting-focused trip after the holidays; spring is better for green landscapes and longer days. See our guide to the [best time to visit Frascati](/guides/best-time-to-visit-frascati/) for each season.
+December suits you if you want the festive atmosphere; [January](/guides/frascati-in-january/) suits a quieter, tasting-focused trip after the holidays; [February](/guides/frascati-in-february/) adds Carnival and Valentine's Day; spring is better for green landscapes and longer days. See our guide to the [best time to visit Frascati](/guides/best-time-to-visit-frascati/) for each season.
 
 ## Our recommended December plan
 
@@ -394,6 +394,7 @@ Avoid an overfilled day: a four-hour wine tour, several Castelli Romani towns, a
 
 - [Frascati at Christmas 2026](/guides/frascati-christmas/)
 - [Frascati in January](/guides/frascati-in-january/)
+- [Frascati in February](/guides/frascati-in-february/)
 - [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/)
 - [Best time to visit Frascati](/guides/best-time-to-visit-frascati/)
 - [Rome to Frascati by train](/guides/rome-to-frascati-by-train/)

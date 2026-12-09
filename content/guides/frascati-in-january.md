@@ -397,12 +397,13 @@ For one winery visit, stay in Rome and take the train. A night in Frascati makes
 
 ## Our verdict: when to go and what to book
 
-Keep the day simple: a direct train, one booked winery visit, a walk around the centre and a train home before it gets late. From 1 to 10 January 2027, stay until dark for the Christmas Village. Later in the month, come for the wine and the lunch.
+Keep the day simple: a direct train, one booked winery visit, a walk around the centre and a train home before it gets late. From 1 to 10 January 2027, stay until dark for the Christmas Village. Later in the month, come for the wine and the lunch. Staying into the new month? Our guide to [Frascati in February](/guides/frascati-in-february/) covers Carnival and Valentine's Day.
 
 On a first visit, book the {{< gyg-link tour="410821" >}}half-day tour with farmhouse lunch{{< /gyg-link >}}, because the station transfer and the meal are included. If you already know Italian wine and want something shorter, choose Merumalia and book your taxi. If rain is forecast, choose a {{< gyg-link tour="601703" >}}pasta class at the farmhouse{{< /gyg-link >}} or {{< gyg-link tour="415496" >}}in town{{< /gyg-link >}}. Check your exact date before you buy the train ticket, because January departures are limited.
 
 ## Related reading
 
+- [Frascati in February](/guides/frascati-in-february/)
 - [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/)
 - [Frascati in December](/guides/frascati-december/)
 - [Frascati at Christmas 2026](/guides/frascati-christmas/)
