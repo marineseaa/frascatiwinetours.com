@@ -138,7 +138,7 @@ Three ways to plan it:
 2. **A food-and-wine date:** book a winery experience with transfers and lunch. The most expensive option isn't always the most romantic, so choose by atmosphere and length.
 3. **A hands-on date:** reserve a small-group or private pasta class. It still works if it rains all afternoon.
 
-Minardi says its traditional tour normally runs on Sundays, but that doesn't confirm a place on 14 February 2027, so ask. Check the Sunday return trains too, especially if you plan a late lunch. A private tasting costs more; pay for it only if it buys what you want, such as flexible times, a quiet table or a pickup in Rome. For more couple-friendly ideas, see our guide to [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/).
+Minardi says its traditional tour normally runs on Sundays, but that doesn't confirm a place on 14 February 2027, so ask. Check the Sunday return trains too, especially if you plan a late lunch. A private tasting costs more; pay for it only if it buys what you want, such as flexible times, a quiet table or a pickup in Rome. For more couple-friendly ideas, see our guides to [Frascati wine tours in winter](/guides/frascati-wine-tours-winter/) and [romantic winter day trips from Rome](/guides/romantic-winter-day-trips-from-rome/).
 
 ## Which wine tour should you choose in February?
 

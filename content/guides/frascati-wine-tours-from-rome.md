@@ -92,7 +92,7 @@ All the tours ranked with their meeting points and group sizes: [Frascati wine t
 |---|---|---|
 | **A first-timer** | The {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} | Town, vineyard and lunch, all arranged; see our [wine tasting with lunch](/guides/frascati-wine-tasting-with-lunch/) guide |
 | **A food lover** | The {{< gyg-link tour="601703" >}}vineyard pasta masterclass{{< /gyg-link >}} | Hands-on, and you eat what you make |
-| **A couple** | The {{< gyg-link tour="848244" >}}private driver tasting{{< /gyg-link >}} | Your own table and no train; more in our [private tours guide](/private-frascati-wine-tours/) |
+| **A couple** | The {{< gyg-link tour="848244" >}}private driver tasting{{< /gyg-link >}} | Your own table and no train; more in our [private tours guide](/private-frascati-wine-tours/) and our [winter date ideas](/guides/romantic-winter-day-trips-from-rome/) |
 | **A family** | The {{< gyg-link tour="415496" >}}town pasta-and-wine-cave class{{< /gyg-link >}} | Children have something to do; ask about child prices when you book |
 | **On a budget** | Do it yourself: train, porchetta and a fraschetta | Regional train fare plus a sandwich and a carafe |
 | **Active** | The {{< viator-link tour="133210P18" >}}e-bike vineyard tour{{< /viator-link >}} | The hills are steep, and the electric assist handles them |

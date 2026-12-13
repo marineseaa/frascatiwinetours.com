@@ -118,7 +118,7 @@ Watch out for reduced schedules, fewer private departures, restaurant closures, 
 
 ### February: a couple's outing or a cooking class
 
-February is still winter, but the days are getting longer. A pasta class or a wine-and-lunch tour makes a good shared meal, including around Valentine's Day.
+February is still winter, but the days are getting longer. A pasta class or a wine-and-lunch tour makes a good shared meal, including around Valentine's Day; our guide to [other romantic winter day trips from Rome](/guides/romantic-winter-day-trips-from-rome/) compares Frascati with Castel Gandolfo, Tivoli and Orvieto.
 
 Choose February if you are celebrating, want a food-led day out, or know Rome already and want something different. Our [Frascati in February](/guides/frascati-in-february/) guide has the weather, Valentine's Day and Carnival.
 
