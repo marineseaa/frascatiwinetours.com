@@ -6,6 +6,7 @@
 
   
   {{ partial "hero.html"           $ctx }}
+  {{ partial "breadcrumb-landing.html" $ctx }}
   <section class="landing-intro"><div class="container container-narrow"><p>{{ .Params.intro }}</p></div></section>
   {{ partial "booking-widget.html" $ctx }}
   {{ partial "highlights.html"     $ctx }}

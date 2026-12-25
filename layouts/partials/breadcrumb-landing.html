@@ -1,0 +1,20 @@
+{{/* Breadcrumb for landing pages, with the BreadcrumbList that mirrors it (O219).
+     The where-to-stay page (stayAddress) has two levels: Home, page. */}}
+{{- $label := .Site.Params.toursBreadcrumbLabel | default "Tours" -}}
+{{- $title := .Page.Params.h1 | default .Page.Title -}}
+{{- $isStay := .Page.Params.stayAddress -}}
+<nav class="breadcrumb breadcrumb--landing" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb-list">
+      <li><a href="/">Home</a></li>
+      {{ if not $isStay }}<li><a href="/tours/">{{ $label }}</a></li>{{ end }}
+      <li aria-current="page">{{ $title }}</li>
+    </ol>
+  </div>
+</nav>
+{{- $items := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" .Site.BaseURL) -}}
+{{- if not $isStay -}}{{- $items = $items | append (dict "@type" "ListItem" "position" 2 "name" $label "item" ("tours/" | absURL)) -}}{{- end -}}
+{{- $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" $title "item" .Page.Permalink) }}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}
+</script>

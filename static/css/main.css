@@ -3127,3 +3127,8 @@ table > tbody:first-child > tr:first-child > th:nth-child(even) {
   .faq-question { padding: 16px 16px; }
   .faq-answer-inner { padding: 0 16px 18px; }
 }
+
+/* Swipe line under tables wider than a phone; breadcrumb under the landing hero (O219) */
+.table-scroll-hint { margin: calc(-1 * var(--space-4)) 0 var(--space-6); font-size: 0.8125rem; color: var(--stone); }
+.table-scroll-hint[hidden] { display: none; }
+.breadcrumb--landing { margin: 0; }
