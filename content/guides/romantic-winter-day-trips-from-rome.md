@@ -86,7 +86,7 @@ Minardi lists the class at €74 per person (€54 under 16) for about four hour
 
 <img class="hook-image" src="/images/gyg/601703-g1-1200w.webp" alt="A tray of freshly made ravioli on a dark wooden table, ready to be cooked" width="1200" height="600" loading="lazy">
 
-A shared task often makes a more memorable date than a standard tasting, and most of the class happens indoors. It also suits couples where one of you cares much more about wine than the other. If you'd rather stay in the centre of Frascati, the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from about €53 per person, 4.9/5 from 1,200+ reviews) runs in a historic cellar in town.
+A shared task often makes a more memorable date than a standard tasting, and most of the class happens indoors. It also suits couples where one of you cares much more about wine than the other. If you'd rather stay in the centre of Frascati, the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from about €49 per person, 4.9/5 from 1,200+ reviews) runs in a historic cellar in town.
 
 The drawback: classes are hands-on and usually sociable, not intimate. Ask about the class size, how long you'll stand, dietary needs and whether one of you can skip the wine.
 

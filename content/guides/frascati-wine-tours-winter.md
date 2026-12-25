@@ -48,13 +48,13 @@ Wine work carries on after the harvest. Grapes are picked earlier in the year, s
 |---|---|---|---|---|---|
 | Winery tasting with a farmhouse lunch | First-timers, food lovers, couples | Warm and social; bad weather matters less | Takes most of the day once you add the trains | Is lunch a full meal? Is the station transfer included? | {{< gyg-link tour="410821" >}}From Rome: Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} (from about €84, 4.9/5 from 540+ reviews) |
 | Short cellar tasting (1–2 hours) | Visitors with limited time | Indoors; easy to fit around other plans | Getting there can take as long as the tasting | Is the tasting room indoors and heated? | Booked directly with the winery, such as Merumalia (below) |
-| Wine tasting with a pasta class | Families, couples, travellers who like to cook | A strong rainy-day choice | Costs more and takes longer than a simple tasting | How long is the class? Dietary options? | {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €79, 4.9/5 from 180+ reviews) |
-| Private winery visit | Special occasions, small groups | More control over timing and a weather backup | Higher total cost, often charged per group | Does the private transport start in Rome? | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} (from about €129, 4.8/5 from 60+ reviews) |
+| Wine tasting with a pasta class | Families, couples, travellers who like to cook | A strong rainy-day choice | Costs more and takes longer than a simple tasting | How long is the class? Dietary options? | {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €84, 4.9/5 from 180+ reviews) |
+| Private winery visit | Special occasions, small groups | More control over timing and a weather backup | Higher total cost, often charged per group | Does the private transport start in Rome? | {{< gyg-link tour="848244" >}}Rome Countryside: Wine Tasting Tour with Private Driver{{< /gyg-link >}} (from about €139, 4.8/5 from 60+ reviews) |
 | Town walk and winery | First-time visitors to Frascati | Local history with the tasting | Outdoor walking in cold or rain | How much of the walk is outside? | {{< gyg-link tour="410821" >}}Frascati wine tour with farmhouse lunch{{< /gyg-link >}}, which starts with a short town walk |
 | Vineyard hike or e-bike tour | Active travellers on a dry day | Clear days bring long views | Rain, mud, wind and early dusk | Does the operator run it in winter? | {{< viator-link tour="133210P18" >}}Rome: Frascati Vineyard Bike Tour with Train Tickets{{< /viator-link >}} (5.0/5 from 10 reviews on Viator, a small sample) |
 | Your own wine stops in town | Independent and budget-minded travellers | Flexible; easy to change for the weather | No cellar or vineyard visit | Which bars and restaurants open that day? | No booking needed |
 
-For most first winter visits, a guided tasting with lunch and a transfer from Frascati station is the easiest choice. If rain is forecast, pick an indoor tasting or a cooking class with a stated wet-weather plan. On a very short trip, a lunch in town with local wine beats a taxi to a remote estate for a rushed visit.
+For most first winter visits, a guided tasting with lunch and a transfer from Frascati station is the easiest choice. If rain is forecast, pick an indoor tasting or a cooking class, and [compare your options for a wet day](/guides/rainy-day-wine-experiences-near-rome/). On a very short trip, a lunch in town with local wine beats a taxi to a remote estate for a rushed visit.
 
 ## Two Frascati wineries to compare for winter
 
@@ -76,7 +76,7 @@ The drawback: parts of the day are outside, and the farmhouse is a drive from th
 
 Minardi states that the Roma Termini–Frascati train ticket is not included; its page gives €2.20 each way. Check the current fare when you buy.
 
-Minardi also runs a [pasta-making and wine-tasting class](https://minardifrascatiwinery.com/wine-tours/wine-tour-pasta-making/) with the station transfer, a cellar visit and lunch, sold on GetYourGuide as the {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €79, 4.9/5 from 180+ reviews). You make ravioli, fettuccine and maltagliati over about four hours. On a rainy day, this hands-on class is the better pick of the two.
+Minardi also runs a [pasta-making and wine-tasting class](https://minardifrascatiwinery.com/wine-tours/wine-tour-pasta-making/) with the station transfer, a cellar visit and lunch, sold on GetYourGuide as the {{< gyg-link tour="601703" >}}From Rome: Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (from about €84, 4.9/5 from 180+ reviews). You make ravioli, fettuccine and maltagliati over about four hours. On a rainy day, this hands-on class is the better pick of the two.
 
 ### 2. Merumalia: a shorter tasting with an indoor room for winter
 
@@ -262,7 +262,7 @@ An independent trip works well for a lunch in town and some sightseeing. If you 
 
 ## Winter wine tour versus wine tasting in Rome
 
-A tasting in Rome is easier if you are short on time, the weather is bad or you want an evening activity with no travel. A Frascati winery visit shows you where the wine comes from and how it is made, even with bare vines. In Rome, the {{< gyg-link tour="776900" >}}Rome: Fine Wine Tasting & Food Pairing with Dinner Option{{< /gyg-link >}} (from about €49, 4.9/5 from 70+ reviews) takes about 1.5 hours, and the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from about €53, 4.9/5 from 1,200+ reviews) is a pasta class in a wine cave in Frascati town itself, with about 100 steps on the approach.
+A tasting in Rome is easier if you are short on time, the weather is bad or you want an evening activity with no travel. A Frascati winery visit shows you where the wine comes from and how it is made, even with bare vines. In Rome, the {{< gyg-link tour="776900" >}}Rome: Fine Wine Tasting & Food Pairing with Dinner Option{{< /gyg-link >}} (from about €49, 4.9/5 from 70+ reviews) takes about 1.5 hours, and the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from about €49, 4.9/5 from 1,200+ reviews) is a pasta class in a wine cave in Frascati town itself, with about 100 steps on the approach.
 
 | Factor | Frascati winery visit | Wine tasting in central Rome |
 |---|---|---|

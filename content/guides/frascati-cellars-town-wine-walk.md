@@ -139,7 +139,7 @@ Walk in the morning, then retreat to a cellar lunch. The tufa grottoes stay cool
 
 ### On a rainy day
 
-Museum, cathedral, Gesù, then a long, slow lunch in a cellar.
+Museum, cathedral, Gesù, then a long, slow lunch in a cellar. To add a tasting or a class, see [which wine experiences suit a rainy day](/guides/rainy-day-wine-experiences-near-rome/).
 
 ### Add a winery visit
 
@@ -170,7 +170,7 @@ If you'd rather someone else planned it:
 | Option | Format | Best for | Our pick |
 |---|---|---|---|
 | **Half-day wine tour with farmhouse lunch** | Guided town walk, then a family farmhouse and its old cellar, three wines and lunch; about 4 hours from Frascati station | Town, cellar and lunch in one morning | {{< gyg-link tour="410821" >}}From Rome: Half-Day Frascati Wine Tour with Farmhouse Lunch{{< /gyg-link >}} (from €84, 4.9/5 from 535 reviews) |
-| **Pasta class with a Roman wine cave** | Fresh pasta in a historic cellar, two family wines and a visit to the wine cave; about 2.5 hours from Frascati station | Seeing a cave cellar on a budget | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from €53, 4.9/5 from 1,200+ reviews) |
+| **Pasta class with a Roman wine cave** | Fresh pasta in a historic cellar, two family wines and a visit to the wine cave; about 2.5 hours from Frascati station | Seeing a cave cellar on a budget | {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar{{< /gyg-link >}} (from €49, 4.9/5 from 1,200+ reviews) |
 | **E-bike tour with wine tasting** | Group ride of up to 15 to a vineyard, with train tickets from Rome; about 6 hours, tasting only | An active day | {{< viator-link tour="133210P18" >}}Frascati Vineyard Bike Tour with Train Tickets{{< /viator-link >}} (from €183, 5.0/5 from 10 reviews on Viator; a new listing with few reviews so far) |
 
 *Ratings checked November 2026. Check current details and prices before booking.*

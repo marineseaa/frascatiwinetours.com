@@ -23,7 +23,7 @@ Frascati is worth visiting in January if you want a cellar tasting, a long lunch
 | Is Frascati worth visiting in January? | Yes, for a winery lunch, a guided tasting or a relaxed walk around town; less so for vineyard scenery and long outdoor walks. |
 | How far is it from Rome? | About 30 minutes by regional train from Roma Termini. |
 | How cold does it get? | The average low is 3°C (37°F) and the average high 12°C (54°F). |
-| Does it rain? | Yes, about 103 mm in an average January. Bring a waterproof layer. |
+| Does it rain? | Yes, about 66 mm in an average January at Rome's Ciampino airport. Bring a waterproof layer. |
 | How much daylight is there? | About 9 hours 12 minutes on 1 January and 10 hours by 31 January. |
 | Are winery tours running? | Some are, on fewer days than in summer. Confirm your date before you buy a train ticket. |
 | Is the Christmas market still open? | The 2026–27 Christmas Village is listed from 21 November 2026 to 10 January 2027. |
@@ -87,13 +87,13 @@ Once the Christmas Village closes, treat Frascati as a town-and-wine day. There 
 
 Plan for cool days, chilly evenings and possible rain. Frascati sits in the hills southeast of Rome and can feel colder than the city, especially at an exposed viewpoint or on a station platform.
 
-These are [long-term January averages](https://www.ilmeteo.it/portale/medie-climatiche/Frascati) from the Roma Ciampino weather station, the nearest to Frascati:
+These are [long-term January averages](https://www.ilmeteo.it/portale/medie-climatiche/Frascati) from the Roma Ciampino weather station, the nearest to Frascati, with rainfall from the [1991–2020 climate normals](https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/RomaCiampino_16239.csv):
 
 | January average | Figure |
 |---|---|
 | Low temperature | 3°C (37°F) |
 | High temperature | 12°C (54°F) |
-| Rain over the month | 103 mm |
+| Rain over the month (1991–2020) | 66 mm |
 | Sunshine | 4 hours a day |
 
 Your day may be warmer, colder, wetter or sunnier, so check the forecast a day or two before.

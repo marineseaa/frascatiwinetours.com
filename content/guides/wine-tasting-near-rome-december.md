@@ -36,7 +36,7 @@ December suits wine, food and cellars, and suits scenic vineyard walks less. The
 
 Days are short, and cold rain or wind can make an exposed vineyard walk unpleasant. Plan for a chilly outdoor stretch and bring a warm layer even if central Rome feels mild: hilltop Frascati and the higher estates can be colder than the city. Check a current forecast a few days out, since monthly averages tell you little about your day.
 
-The best winter tour puts the cellar, the guided tasting and the food at the centre. A cooking class is another good winter format: you spend a large part of the visit indoors and have something to do besides drinking.
+The best winter tour puts the cellar, the guided tasting and the food at the centre. A cooking class is another good winter format: you spend a large part of the visit indoors and have something to do besides drinking. Our guide to [rainy-day wine tastings near Rome](/guides/rainy-day-wine-experiences-near-rome/) shows which bookings still work on a wet day.
 
 ### December versus spring and harvest season
 

@@ -26,7 +26,7 @@ On a first visit with one free day, book a guided tasting with lunch and transfe
 |---|---|
 | Is Frascati worth visiting in February? | Yes, for a winery lunch, a cooking class or a slow walk around town; less so for vineyard scenery. |
 | How cold does it get? | The average low is 4°C (39°F) and the average high 13°C (55°F). |
-| Does it rain? | Yes, about 99 mm in an average February. Pack a waterproof layer. |
+| Does it rain? | Yes, about 63 mm in an average February at Rome's Ciampino airport. Pack a waterproof layer. |
 | How much daylight is there? | About 10 hours on 1 February and just over 11 hours by 28 February. |
 | How do I get there? | Direct regional train from Roma Termini, about 30 minutes. |
 | Is Carnival on? | The 2026 edition ran from 1 to 17 February. A 2027 edition is promised; dates were not published as of December 2026. |
@@ -51,13 +51,13 @@ February suits you less if your idea of an Italian wine trip is walking between 
 
 ## February weather: how cold and rainy is it?
 
-Frascati sits on the slopes of the Alban Hills, south-east of Rome, and February is still winter here, especially after dark. These are [long-term February averages](https://www.ilmeteo.it/portale/medie-climatiche/Frascati) from the Roma Ciampino weather station, the nearest to Frascati:
+Frascati sits on the slopes of the Alban Hills, south-east of Rome, and February is still winter here, especially after dark. These are [long-term February averages](https://www.ilmeteo.it/portale/medie-climatiche/Frascati) from the Roma Ciampino weather station, the nearest to Frascati, with rainfall from the [1991–2020 climate normals](https://www.ncei.noaa.gov/data/oceans/archive/arc0216/0253808/1.1/data/0-data/Region-6-WMO-Normals-9120/Italy/CSV/RomaCiampino_16239.csv):
 
 | Measure | February average |
 |---|---|
 | Low temperature | 4°C (39°F) |
 | High temperature | 13°C (55°F) |
-| Rain over the month | 99 mm |
+| Rain over the month (1991–2020) | 63 mm |
 
 These are averages over many years, not a forecast for your day. Showers matter more for your plans than snow. A sunny afternoon is pleasant for a walk in town, but a cold wind and wet stone streets change that quickly. You'll see bare vines, olive groves and, on clear days, the view towards Rome. Treat that view as a bonus.
 
@@ -69,7 +69,7 @@ These are averages over many years, not a forecast for your day. Showers matter 
 
 ### Is February warmer than January?
 
-Only slightly. At the same Ciampino station, the February averages run about 1°C above January's (low 4°C against 3°C, high 13°C against 12°C), and the rain is similar (99 mm against 103 mm). Choose February for Carnival, Valentine's Day or the extra daylight, which grows by about an hour over the month. For the January picture, see our guide to [Frascati in January](/guides/frascati-in-january/).
+Only slightly. At the same Ciampino station, the February averages run about 1°C above January's (low 4°C against 3°C, high 13°C against 12°C), and the rain is similar (63 mm against 66 mm). Choose February for Carnival, Valentine's Day or the extra daylight, which grows by about an hour over the month. For the January picture, see our guide to [Frascati in January](/guides/frascati-in-january/).
 
 ## The best things to do in Frascati in February
 
@@ -98,7 +98,7 @@ A tasting at a single estate can suit a February day better than a longer itiner
 
 ### 3. Make pasta or pizza, then taste local wine
 
-In winter the cooking is the main event, so a class works well in February. The {{< gyg-link tour="601703" >}}Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (4.9/5 from 180+ reviews) takes place at the Minardi farmhouse: you make three pasta shapes with the chef, see the cellar, taste the wines and eat lunch, in about four hours, with station transfers included. In town, the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from about €53, 4.9/5 from 1,200+ reviews) lasts about 2.5 hours, with about 100 steps on the way in. Minardi's [pizza class](https://minardifrascatiwinery.com/wine-tours/wine-tour-pizza-making-class/) runs from November to March only on request, for groups of eight or more, and Merumalia also runs a seasonal cooking class followed by a meal with wine.
+In winter the cooking is the main event, so a class works well in February. The {{< gyg-link tour="601703" >}}Pasta Masterclass & Wine Tour in the Vineyard{{< /gyg-link >}} (4.9/5 from 180+ reviews) takes place at the Minardi farmhouse: you make three pasta shapes with the chef, see the cellar, taste the wines and eat lunch, in about four hours, with station transfers included. In town, the {{< gyg-link tour="415496" >}}4-in-1 Pasta Making, Tiramisu, Wine Tasting and Secret Cellar class{{< /gyg-link >}} (from about €49, 4.9/5 from 1,200+ reviews) lasts about 2.5 hours, with about 100 steps on the way in. Minardi's [pizza class](https://minardifrascatiwinery.com/wine-tours/wine-tour-pizza-making-class/) runs from November to March only on request, for groups of eight or more, and Merumalia also runs a seasonal cooking class followed by a meal with wine.
 
 <img class="hook-image" src="/images/gyg/601703-g1-1200w.webp" alt="A tray of freshly made ravioli on a dark wooden table, ready to be cooked" width="1200" height="600" loading="lazy">
 
