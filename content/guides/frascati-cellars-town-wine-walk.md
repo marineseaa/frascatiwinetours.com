@@ -3,7 +3,7 @@ title: Frascati's Historic Cellars and a Self-Guided Town Wine Walk
 description: 'A self-guided walk through Frascati, from the view of Rome on Piazza Marconi to porchetta on the market square and dinner in a tufa cellar, plus how to visit the Roman-era wine caves outside town.'
 type: guides
 date: '2026-11-09'
-dateModified: November 2026
+dateModified: December 2026
 featuredTourId: '410821'
 exploreGroup: guides
 exploreTitle: Frascati cellars and town wine walk
@@ -18,7 +18,7 @@ Frascati is built on soft volcanic tufa full of old cellars. There is no regular
 > **At a glance**
 > - **Walk length:** about 2–3 km in the old town; 2–4 hours with stops
 > - **Effort:** steep at first (stairs up from the station), then cobbled lanes
-> - **Best day:** Tuesday to Friday, when the museum is open and the villa gardens have the best chance of being open
+> - **Best day:** Tuesday to Sunday, because the museum closes on Mondays; check its hours for your day
 > - **Best time:** afternoon into sunset; cellar fraschette are busiest in the evening
 > - **Underground options:** cellar restaurants in town; Roman-era estate cellars by booking
 > - **Getting there:** about 30 minutes by regional train from Roma Termini
@@ -80,7 +80,7 @@ The grand villa above the square was built from 1598 for Cardinal Pietro Aldobra
 
 ### Stop 3: Scuderie Aldobrandini – Museo Tuscolano (30–45 min; closed Mondays)
 
-The villa's 17th-century stables, redesigned by the architect Massimiliano Fuksas, hold finds from ancient Tusculum and Frascati, including pieces linked to Dionysus, the god of wine. The museum's own leaflet gives Tuesday to Sunday, 10:00 to 19:00, with a €3 full ticket. This is your rainy-day stop.
+The villa's 17th-century stables, redesigned by the architect Massimiliano Fuksas, hold finds from ancient Tusculum and Frascati, including pieces linked to Dionysus, the god of wine. It closes on Mondays, and [published hours](https://www.visitcastelliromani.it/en/travelguide/aldobrandini-stables/) for the other days disagree, so check with the museum before you go. The museum's leaflet gives €3 for a full ticket. This is your rainy-day stop.
 
 ### Stop 4: Piazza San Pietro and the cathedral (20 min)
 
@@ -231,7 +231,7 @@ Yes, but it's hilly. Expect stairs from the station and sloping, cobbled streets
 
 ### What can I do in Frascati on a Sunday?
 
-Visit Villa Torlonia park, the cathedral and the Scuderie Aldobrandini museum, which opens Tuesday to Sunday. Sunday is also the main opening day of the Tusculum archaeological park above town.
+Visit Villa Torlonia park, the cathedral and the Scuderie Aldobrandini museum (check its hours first). Sunday is also the main opening day of the Tusculum archaeological park above town.
 
 ### What time is the last train from Frascati to Rome?
 

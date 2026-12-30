@@ -3,7 +3,7 @@ title: 'Rome to Frascati by Train: DIY Wine Day Trip or Guided Tour?'
 description: 'How to take the train from Roma Termini to Frascati: the journey, tickets, Saturdays and the last train back, plus a DIY wine day plan and when a guided tour suits you better.'
 type: guides
 date: '2026-11-09'
-dateModified: November 2026
+dateModified: December 2026
 featuredTourId: '410821'
 exploreGroup: guides
 exploreTitle: Rome to Frascati by train
@@ -12,7 +12,7 @@ autoWidgetAfterSections: 2
 ogImage: /images/rome-to-frascati-wine-tour-hook.webp
 ---
 
-Take a regional FL4 train from Roma Termini to Frascati. [Trenitalia](https://www.trenitalia.com/en/connections/castelli-romani-line.html) gives the ride as about 30 minutes, and a regional ticket costs a couple of euros each way. From the station, a flight of steps brings you up to Frascati's main square. Going it alone is easy if you want the town, the gardens and a fraschetta lunch. Book a tour if you want a proper winery visit, because most cellars take visitors by appointment only and many need a taxi from the station, or if you're travelling on a Saturday, when several tours change their meeting point.
+Take a regional FL4 train from Roma Termini to Frascati. [Trenitalia](https://www.trenitalia.com/en/connections/castelli-romani-line.html) gives the ride as about 30 minutes, and a regional ticket costs a couple of euros each way. From the station, a flight of steps brings you up to Frascati's main square. Going it alone is easy if you want the town, a look at Villa Aldobrandini from outside and a fraschetta lunch. If you're still deciding, see [is Frascati worth a day trip](/guides/is-frascati-worth-visiting/). Book a tour if you want a proper winery visit, because most cellars take visitors by appointment only and many need a taxi from the station, or if you're travelling on a Saturday, when several tours change their meeting point.
 <!--more-->
 
 > **Rome's original wine train.** The Rome–Frascati line opened in 1856 as the first railway in the Papal States. It's an ordinary commuter train, not a dining train, but it still drops you at the foot of Rome's wine country.
@@ -20,7 +20,7 @@ Take a regional FL4 train from Roma Termini to Frascati. [Trenitalia](https://ww
 > **At a glance**
 > - **From:** Roma Termini → Capannelle → Ciampino → **Frascati**
 > - **Journey:** about 30 minutes
-> - **Timetable:** check departures and the last train back in the Trenitalia app for your date; the timetable changes on 13 December 2026
+> - **Timetable:** check departures and the last train back in the Trenitalia app for your date
 > - **Ticket:** a Trenitalia regional ticket; Rome city tickets (BIT) aren't valid
 > - **Buy before you board**, in the app, at a machine or at the ticket office
 > - **Saturdays:** some tours meet at Tor Vergata instead of Frascati, so read your booking
@@ -39,7 +39,7 @@ If your tour has given you a meeting point, our guide to [getting from Rome to y
 
 ## What are the train times from Rome to Frascati?
 
-We don't print a fixed timetable, because the departures change with the day of the week, with engineering works and with each new timetable. The next change is on 13 December 2026. If you are travelling over the holidays, our [Frascati at Christmas guide](/guides/frascati-christmas/) covers the market dates and what to check on 24–26 and 31 December. Search Roma Termini to Frascati in the Trenitalia app or on [trenitalia.com](https://www.trenitalia.com/) for your exact date.
+We don't print a fixed timetable, because the departures change with the day of the week, with engineering works and with each new timetable. The current timetable started on 13 December 2026, so ignore train times you saved before then. If you are travelling over the holidays, our [Frascati at Christmas guide](/guides/frascati-christmas/) covers the market dates and what to check on 24–26 and 31 December. Search Roma Termini to Frascati in the Trenitalia app or on [trenitalia.com](https://www.trenitalia.com/) for your exact date.
 
 ### Roma Termini → Frascati
 
@@ -167,7 +167,7 @@ Which estates welcome visitors: [vineyards and wineries near Rome](/guides/viney
 ### Sunday
 
 - A morning train from Termini
-- Villa Torlonia park, the cathedral and the Scuderie museum (open Tuesday to Sunday)
+- Villa Torlonia park, the cathedral and the Scuderie museum (closed Mondays; check its hours before you go)
 - Long Sunday lunch: book ahead, as it's the busiest meal of the week
 - Check the Sunday last train before lunch, as Sunday evenings have fewer trains
 
@@ -196,7 +196,7 @@ There's no direct train between Frascati and Castel Gandolfo; they're on differe
 
 ### Go DIY if…
 
-- It's a weekday, or a Sunday and you don't mind missing the gardens
+- It's a weekday or a Sunday, and seeing Villa Aldobrandini from outside is enough (its gardens are closed to visitors)
 - You're happy with fraschette and don't need an estate visit
 - You want a slow evening in town and a late train back
 
@@ -258,7 +258,7 @@ Trenitalia's contactless Tap&Tap tickets cover some regional routes. Check in th
 
 ### What time is the last train from Frascati to Rome?
 
-It depends on the day of the week and the timetable, which changes on 13 December 2026. Check the Trenitalia app for your date.
+It depends on the day of the week and the timetable in force. Check the Trenitalia app for your date.
 
 ### Which platform does the Frascati train leave from at Termini?
 

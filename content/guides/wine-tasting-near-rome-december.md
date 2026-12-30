@@ -120,7 +120,7 @@ Regional trains take about 30 minutes. Search your exact outward and return date
 4. Keep the operator's phone number to hand in case of rail disruption.
 5. Recheck the return train after the tasting, especially on Sundays and public holidays.
 
-The [published RFI timetable for Frascati station](https://prm.rfi.it/QO_PRM/QO_Pdf.aspx?Tipo=P&id=1269&lin=it) runs only to 12 December 2026, and the new timetable starts on 13 December, so check later dates against it. A train time printed on an operator's page is an example, not your timetable. Our [Rome to Frascati by train guide](/guides/rome-to-frascati-by-train/) covers tickets, platforms and the station.
+The current timetable started on 13 December 2026, so check your date on [Trenitalia](https://www.trenitalia.com/en.html) and ignore train times saved before then. A train time printed on an operator's page is an example, not your timetable. Our [Rome to Frascati by train guide](/guides/rome-to-frascati-by-train/) covers tickets, platforms and the station.
 
 <img class="hook-image" src="/images/frascati-station-december-evening.webp" alt="A red and white regional train at a small station below a hill town lit with Christmas lights on a December evening" width="1200" height="675" loading="lazy">
 

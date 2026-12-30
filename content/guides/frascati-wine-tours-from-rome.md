@@ -30,14 +30,14 @@ Ready to compare named tours side by side? Our [Frascati wine tours compared](/g
 
 ## Why do a Frascati wine tour?
 
-<img class="hook-image" src="/images/frascati-wine-tours-from-rome-hook.webp" alt="Bottles of local wine and olive oil in a Frascati farmhouse cellar" width="1200" height="630" loading="lazy">
-
 - **It is the closest wine country to Rome.** You step off a city train and reach the vines within the hour.
 - **It takes half a day.** Tuscany day trips from Rome mean a long coach ride each way. From Frascati you are back in time for an evening in Trastevere.
 - **The wine has history.** Frascati was one of Italy's first DOC wines, approved in 1966. Its two top categories, Frascati Superiore and the sweet Cannellino di Frascati, became DOCG in 2011.
 - **The setting is volcanic.** Vineyards grow on the soils of the extinct Alban Hills volcano, and many wineries age wine in cellars cut into soft tufa, some said to date back to Roman times.
 - **Rome is on the horizon.** From several winery terraces, and from the terrace below Frascati's Villa Aldobrandini, you look back across the plain to the city.
 - **The food matters as much as the wine.** The Castelli Romani are porchetta country and home of the *fraschetta*: a simple wine tavern with paper tablecloths, house wine by the carafe and plates of roast pork.
+
+<img class="hook-image" src="/images/frascati-wine-tours-from-rome-hook.webp" alt="Bottles of local wine and olive oil in a Frascati farmhouse cellar" width="1200" height="630" loading="lazy">
 
 ## What happens on a Frascati wine tour?
 
@@ -211,7 +211,7 @@ The {{< gyg-link tour="410821" >}}farmhouse lunch tour{{< /gyg-link >}} and the 
 By regional train from Roma Termini on the Castelli Romani line. It takes about 30 minutes. Buy a Trenitalia regional ticket, because Rome city transport tickets don't cover Frascati, and check the timetable on the day.
 
 ### Is Frascati worth visiting from Rome?
-Yes, if you want to see wine country without a long day trip. It is the closest wine area to Rome, with family wineries, volcanic cellars, porchetta and views back to the city, all within half a day.
+Yes, if you want to see wine country without a long day trip. It is the closest wine area to Rome, with family wineries, volcanic cellars, porchetta and views back to the city, all within half a day. Our guide [is Frascati worth visiting](/guides/is-frascati-worth-visiting/) says who should skip it.
 
 ### Where do Frascati wine tours start?
 Most start outside Frascati station, met off a morning train from Termini. On Saturdays, some tours, including the {{< viator-link tour="111408P1" >}}Classic Half-Day tour{{< /viator-link >}} and the {{< gyg-link tour="601703" >}}farmhouse pasta class{{< /gyg-link >}}, meet at Tor Vergata station instead. Private tours collect you in Rome.

@@ -3,7 +3,7 @@ title: 'Frascati in December 2026: Week-by-Week Plan, Weather and Wineries'
 description: 'Plan a December day in Frascati: what changes week by week, 8 December and the Christmas holidays, sunset and weather, winery tours that run in winter, and trains from Rome.'
 type: guides
 date: '2026-11-29'
-dateModified: November 2026
+dateModified: December 2026
 featuredTourId: '410821'
 exploreGroup: guides
 exploreTitle: Frascati in December
@@ -392,6 +392,7 @@ Avoid an overfilled day: a four-hour wine tour, several Castelli Romani towns, a
 
 ## Related reading
 
+- [Is Frascati worth visiting?](/guides/is-frascati-worth-visiting/)
 - [Frascati at Christmas 2026](/guides/frascati-christmas/)
 - [Frascati in January](/guides/frascati-in-january/)
 - [Frascati in February](/guides/frascati-in-february/)

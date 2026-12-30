@@ -51,7 +51,7 @@ Consider something else if you:
 - Are counting on a sunny view. Winter weather changes quickly.
 - Expect a tasting to include pickup from your Rome hotel. Most Frascati tours meet at the station, so check the listing.
 
-If you only want to try Italian wines indoors, a wine bar or guided tasting in central Rome is easier. Our guide to [wine tasting near Rome in December](/guides/wine-tasting-near-rome-december/) compares the two, and most of the advice holds for January. Frascati is worth the train ride when you also want to see the town, the volcanic hills and the cellar, and meet the people who make the wine.
+If you only want to try Italian wines indoors, a wine bar or guided tasting in central Rome is easier. Our guide to [wine tasting near Rome in December](/guides/wine-tasting-near-rome-december/) compares the two, and most of the advice holds for January. Frascati is worth the train ride when you also want to see the town, the volcanic hills and the cellar, and meet the people who make the wine. For the rest of the year, see [who Frascati suits](/guides/is-frascati-worth-visiting/).
 
 ## What is Frascati like in January?
 
@@ -199,7 +199,7 @@ Villa Aldobrandini stands above the main square and is one of Frascati's best-kn
 
 ### Check the Scuderie Aldobrandini museum
 
-The villa's former stables now hold the Museo Tuscolano, with archaeological finds from Tusculum and models of the area's historic villas. It is a good indoor stop on a cold day, but confirm the hours first. The museum's leaflet gives Tuesday to Sunday, 10:00 to 19:00, while [the regional visitor guide](https://www.visitcastelliromani.it/en/travelguide/aldobrandini-stables/) lists only 15:00 to 18:00 from Tuesday to Thursday. If you're going midweek, the afternoon is the safer choice.
+The villa's former stables now hold the Museo Tuscolano, with archaeological finds from Tusculum and models of the area's historic villas. It is a good indoor stop on a cold day, but confirm the hours with the museum first. It closes on Mondays, and the museum's leaflet and [the regional visitor guide](https://www.visitcastelliromani.it/en/travelguide/aldobrandini-stables/) disagree about the hours from Tuesday to Thursday. If you're going midweek, the afternoon is the safer choice.
 
 ### Eat at a fraschetta
 
@@ -246,7 +246,7 @@ Keep the tasting if the operator confirms an indoor plan, and skip the viewpoint
 
 ### By train: the simplest choice for most visitors
 
-Trenitalia gives the journey from Roma Termini to Frascati as [about 30 minutes on the Castelli Romani line](https://www.trenitalia.com/en/connections/castelli-romani-line.html). Times vary by day, on public holidays and during engineering works, and a new timetable starts on 13 December 2026.
+Trenitalia gives the journey from Roma Termini to Frascati as [about 30 minutes on the Castelli Romani line](https://www.trenitalia.com/en/connections/castelli-romani-line.html). Times vary by day, on public holidays and during engineering works, and the current timetable started on 13 December 2026, so check your date again if you looked it up before then.
 
 1. Search Roma Termini to Frascati for your actual travel date.
 2. Check both the outbound and the return train before you book the winery.

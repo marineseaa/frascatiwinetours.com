@@ -200,7 +200,7 @@ This suits families with young children. You won't see Frascati itself and the t
 
 Start at Roma Termini and search for "Frascati" as your destination on the [Trenitalia website](https://www.trenitalia.com/en.html) or app. The direct regional journey takes about 30 minutes, although departures and gaps in the timetable vary by day. Frascati station sits below the historic centre, so expect an uphill walk on arrival. Fares are a few euros one way; check the live booking engine for your date ([Rome2Rio route reference](https://www.rome2rio.com/Train/Roma-Termini/Frascati)).
 
-**Check the return as carefully as the outward train.** Sunday and public-holiday service can be less frequent than on weekdays, so find the last practical train back before you stay for the lights. Trenitalia's winter timetable changes on 13 December 2026, so check trains after that date again. Our [Rome to Frascati by train](/guides/rome-to-frascati-by-train/) guide covers tickets, platforms and the walk up.
+**Check the return as carefully as the outward train.** Sunday and public-holiday service can be less frequent than on weekdays, so find the last practical train back before you stay for the lights. Trenitalia's current timetable started on 13 December 2026, so check again if you looked up your trains before then. Our [Rome to Frascati by train](/guides/rome-to-frascati-by-train/) guide covers tickets, platforms and the walk up.
 
 <img class="hook-image" src="/images/frascati-station-december-evening.webp" alt="A red and white regional train at a small station below a hill town lit with Christmas lights on a December evening" width="1200" height="675" loading="lazy">
 
