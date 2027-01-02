@@ -274,7 +274,7 @@ Usually not on a short January day that already includes a four-hour wine tour. 
 | Lunch in town | Check the menu before you sit down; prices vary with the type of place. |
 | Taxi to a countryside estate | Ask for a price and book the return before you leave the station. |
 | Christmas Village | No booking needed to visit; food, rides and skating may cost extra. |
-| Museo Tuscolano | €3 full price in the museum's leaflet; check for exhibitions. |
+| Museo Tuscolano | €5, or €3 reduced, according to [local press in April 2026](https://www.infocastelliromani.it/2026/04/22/frascati-cultura-archeologia-ed-enologia-alle-scuderie-aldobrandini-25-26-aprile/); check for exhibitions. |
 
 Compare the total, not the headline price. A cheaper tasting plus two taxis and lunch can cost as much as a tour with transfers, lunch and wine included. Our [Frascati wine tour cost guide](/guides/frascati-wine-tour-cost/) compares the prices.
 

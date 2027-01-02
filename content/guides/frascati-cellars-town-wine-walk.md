@@ -12,7 +12,7 @@ autoWidgetAfterSections: 1
 ogImage: /images/frascati-wine-tours-from-rome-hook.webp
 ---
 
-Frascati is built on soft volcanic tufa full of old cellars. There is no regular, ticketed "underground Frascati" tour, but you can still get into the grottoes: eat or drink in a restaurant set inside a tufa cellar in the old town, book a visit to a Roman-era wine cave at an estate just outside town, or watch for the occasional open day. The easiest way to see it all is on foot. A self-guided walk of two to four hours takes you from the view of Rome on Piazza Marconi past Villa Aldobrandini, the cathedral and the market square to a cantina for a jug of house wine, and you finish with dinner in a cellar.
+Frascati is built on soft volcanic tufa full of old cellars. There is no regular, ticketed "underground Frascati" tour, but you can still get into the grottoes: eat or drink in a restaurant set inside a tufa cellar in the old town, book a visit to a Roman-era wine cave at an estate just outside town, or watch for the occasional open day. The easiest way to see it all is on foot. A self-guided walk of two to four hours takes you from the view of Rome on Piazza Marconi past Villa Aldobrandini, the cathedral and the market square to a cantina for a jug of house wine, and you finish with dinner in a cellar. If you'd rather pick your own sights than follow a route, see [what to do in Frascati](/guides/things-to-do-in-frascati/).
 <!--more-->
 
 > **At a glance**
@@ -80,7 +80,7 @@ The grand villa above the square was built from 1598 for Cardinal Pietro Aldobra
 
 ### Stop 3: Scuderie Aldobrandini – Museo Tuscolano (30–45 min; closed Mondays)
 
-The villa's 17th-century stables, redesigned by the architect Massimiliano Fuksas, hold finds from ancient Tusculum and Frascati, including pieces linked to Dionysus, the god of wine. It closes on Mondays, and [published hours](https://www.visitcastelliromani.it/en/travelguide/aldobrandini-stables/) for the other days disagree, so check with the museum before you go. The museum's leaflet gives €3 for a full ticket. This is your rainy-day stop.
+The villa's 17th-century stables, redesigned by the architect Massimiliano Fuksas, hold finds from ancient Tusculum and Frascati, including pieces linked to Dionysus, the god of wine. It closes on Mondays, and [published hours](https://www.visitcastelliromani.it/en/travelguide/aldobrandini-stables/) for the other days disagree, so check with the museum before you go. A ticket costs €5, or €3 reduced, according to [local press in April 2026](https://www.infocastelliromani.it/2026/04/22/frascati-cultura-archeologia-ed-enologia-alle-scuderie-aldobrandini-25-26-aprile/). This is your rainy-day stop.
 
 ### Stop 4: Piazza San Pietro and the cathedral (20 min)
 

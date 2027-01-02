@@ -119,7 +119,7 @@ Climb the stone staircase from the station forecourt up to Piazza Marconi, the t
 
 **Accessibility:** the stairs to the square are the main obstacle, so wheelchair users and travellers with heavy luggage should plan a taxi or a private transfer. Ask RFI's assistance service before you travel whether help is available at Frascati on your date.
 
-Then explore on foot with our [self-guided Frascati town wine walk](/guides/frascati-cellars-town-wine-walk/).
+Then explore on foot with our [self-guided Frascati town wine walk](/guides/frascati-cellars-town-wine-walk/). Or pick from the [things to do in Frascati](/guides/things-to-do-in-frascati/), where you can check which days each sight is open.
 
 ## Can you get to Frascati without the train?
 

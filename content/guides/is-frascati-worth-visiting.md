@@ -47,7 +47,7 @@ The stairs matter from the start: the usual way up from the station to the main 
 
 ### Walk around the old town
 
-Start at Piazza San Pietro and the cathedral, then wander the lanes around it. An hour is enough without a coffee stop. Our [self-guided town wine walk](/guides/frascati-cellars-town-wine-walk/) gives a full route with cellars and places to stop.
+Start at Piazza San Pietro and the cathedral, then wander the lanes around it. An hour is enough without a coffee stop. Our [self-guided town wine walk](/guides/frascati-cellars-town-wine-walk/) gives a full route with cellars and places to stop. For every sight with its opening days and prices, see [things to do in Frascati](/guides/things-to-do-in-frascati/).
 
 ### See Villa Aldobrandini from outside
 
